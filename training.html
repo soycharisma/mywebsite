@@ -1,1 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Training & Professional Development - My Hub</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800 flex flex-col min-h-screen">
 
+  <!-- Header / Navigation -->
+  <header class="bg-white border-b border-gray-200 sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-xl font-bold text-gray-900 tracking-tight">
+        My Hub
+      </a>
+      <nav class="hidden md:flex space-x-8 text-sm font-medium">
+        <a href="index.html" class="text-gray-600 hover:text-blue-600 transition-colors">Home</a>
+        <a href="training.html" class="text-blue-600 font-semibold">Training</a>
+        <a href="comptia-a.html" class="text-gray-600 hover:text-blue-600 transition-colors">CompTIA A+</a>
+        <a href="salesforce.html" class="text-gray-600 hover:text-blue-600 transition-colors">Salesforce</a>
+        <a href="certifications.html" class="text-gray-600 hover:text-blue-600 transition-colors">Certifications</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="bg-white border-b border-gray-200 py-12 px-4 sm:px-6 lg:px-8 text-center">
+    <div class="max-w-3xl mx-auto">
+      <div class="inline-flex items-center justify-center p-3 bg-blue-100 text-blue-600 rounded-xl mb-4">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z" />
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 01-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+        </svg>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
+        Training & Skills Development
+      </h1>
+      <p class="mt-3 text-lg text-gray-600">
+        A breakdown of technical bootcamps, hands-on workshops, and continuous learning programs I have completed.
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="flex-grow py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-5xl mx-auto space-y-12">
+
+      <!-- Section: Key Skills Overview -->
+      <div>
+        <h2 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+          <span class="w-2.5 h-2.5 bg-blue-600 rounded-full"></span>
+          Core Competencies Covered
+        </h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+          <div class="bg-white border border-gray-200 rounded-lg p-3 text-sm font-medium text-gray-700 shadow-sm text-center">
+            IT Support & Troubleshooting
+          </div>
+          <div class="bg-white border border-gray-200 rounded-lg p-3 text-sm font-medium text-gray-700 shadow-sm text-center">
+            Network Fundamentals
+          </div>
+          <div class="bg-white border border-gray-200 rounded-lg p-3 text-sm font-medium text-gray-700 shadow-sm text-center">
+            Salesforce Administration
+          </div>
+          <div class="bg-white border border-gray-200 rounded-lg p-3 text-sm font-medium text-gray-700 shadow-sm text-center">
+            System Security & OS Setup
+          </div>
+        </div>
+      </div>
+
+      <!-- Section: Detailed Training Cards -->
+      <div>
+        <h2 class="text-xl font-bold text-gray-900 mb-6 flex items-center gap-2">
+          <span class="w-2.5 h-2.5 bg-blue-600 rounded-full"></span>
+          Completed Programs & Bootcamps
+        </h2>
+
+        <div class="space-y-6">
+
+          <!-- Program 1 -->
+          <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-gray-100 pb-4 mb-4 gap-2">
+              <div>
+                <h3 class="text-xl font-bold text-gray-900">Information Technology Support Bootcamp</h3>
+                <p class="text-sm font-medium text-blue-600">Organization / Platform Name</p>
+              </div>
+              <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-green-100 text-green-800 self-start sm:self-center">
+                Completed • 120 Hours
+              </span>
+            </div>
+            <p class="text-sm text-gray-600 mb-4">
+              Comprehensive hands-on program focusing on computer hardware, operating system installation, ticketing systems, active directory management, and user support protocols.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 bg-gray-100 text-gray-700 text-xs font-medium rounded">Hardware Support</span>
+              <span class="px-2.5 py-1 bg-gray-100 text-gray-700 text-xs font-medium rounded">Windows / Linux</span>
+              <span class="px-2.5 py-1 bg-gray-100 text-gray-700 text-xs font-medium rounded">Help Desk Ticketing</span>
+            </div>
+          </div>
+
+          <!-- Program 2 -->
+          <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-gray-100 pb-4 mb-4 gap-2">
+              <div>
+                <h3 class="text-xl font-bold text-gray-900">CRM & Business Systems Training</h3>
+                <p class="text-sm font-medium text-blue-600">Trailhead / Salesforce Academy</p>
+              </div>
+              <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-green-100 text-green-800 self-start sm:self-center">
+                Completed • 60 Hours
+              </span>
+            </div>
+            <p class="text-sm text-gray-600 mb-4">
+              Focused training covering data management, automation rules, user management, standard/custom objects, security profiles, and building interactive dashboards.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 bg-gray-100 text-gray-700 text-xs font-medium rounded">Salesforce Admin</span>
+              <span class="px-2.5 py-1 bg-gray-100 text-gray-700 text-xs font-medium rounded">Process Automation</span>
+              <span class="px-2.5 py-1 bg-gray-100 text-gray-700 text-xs font-medium rounded">Data Security</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-gray-200 py-6 text-center text-sm text-gray-500">
+    &copy; 2026 Your Name. All rights reserved.
+  </footer>
+
+</body>
+</html>
