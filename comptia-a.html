@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CompTIA A+ Preparation & Knowledge Base - My Hub</title>
+  <title>CompTIA A+ Preparation &amp; Knowledge Base - My Hub</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-gray-50 font-sans text-gray-800 flex flex-col min-h-screen">
@@ -33,10 +33,10 @@
         </svg>
       </div>
       <h1 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
-        CompTIA A+ (220-1201 & 220-1202)
+        CompTIA A+ (220-1201 &amp; 220-1202)
       </h1>
       <p class="mt-3 text-lg text-gray-600">
-        The CompTIA A+ is an entry-level credential that provides basic technical skills in hardware, software and troubleshooting. You need to pass two exams in order to become certified. This certification helped 1000s of people break into IT. See below of the exam details, information and resources to help you in preparing for the exams. 
+        The CompTIA A+ is an entry-level credential that provides basic technical skills in hardware, software and troubleshooting. You need to pass two exams in order to become certified. Click any domain below to open your full study notes, diagrams, and reference tables in a new browser tab.
       </p>
     </div>
   </section>
@@ -49,7 +49,7 @@
       <div>
         <h2 class="text-xl font-bold text-gray-900 mb-6 flex items-center gap-2">
           <span class="w-2.5 h-2.5 bg-red-600 rounded-full"></span>
-          Exam Details & Specifications
+          Exam Details &amp; Specifications
         </h2>
 
         <div class="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
@@ -104,112 +104,161 @@
         </div>
       </div>
 
-      <!-- Exam Modules Overview Grid -->
+      <!-- Exam Modules Overview Grid (Clickable Domains -> Open New Tab) -->
       <div>
-        <div class="flex items-center justify-between mb-6">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-6">
           <h2 class="text-xl font-bold text-gray-900 flex items-center gap-2">
             <span class="w-2.5 h-2.5 bg-red-600 rounded-full"></span>
-            Core Exam Breakdown & Knowledge Base
+            Core Exam Breakdown &amp; Instructor Notes
           </h2>
-          <span class="text-xs font-semibold text-gray-500 uppercase tracking-wider">Click card to read articles</span>
+          <span class="text-xs font-medium text-red-700 bg-red-50 border border-red-200 px-3 py-1 rounded-full">
+            Click any domain below to open your full notes &amp; diagrams in a new tab
+          </span>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
-          <!-- Core 1 Card (Clickable) -->
-          <a href="comptia-core1.html" class="group bg-white rounded-xl border border-gray-200 p-6 shadow-sm hover:shadow-md hover:border-red-500 transition-all flex flex-col justify-between">
+          <!-- Core 1 Card -->
+          <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between border-b border-gray-100 pb-4 mb-4">
                 <div>
-                  <h3 class="text-lg font-bold text-gray-900 group-hover:text-red-600 transition-colors">Core 1 (220-1201)</h3>
-                  <p class="text-xs text-gray-500">Hardware, Networking & Mobile</p>
+                  <h3 class="text-lg font-bold text-gray-900">Core 1 (220-1201)</h3>
+                  <p class="text-xs text-gray-500">Hardware, Networking &amp; Mobile</p>
                 </div>
                 <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-red-50 text-red-700">
-                  Exam Objectives
+                  5 Domains
                 </span>
               </div>
 
-              <ul class="space-y-3 text-sm text-gray-600 mb-6">
-                <li class="flex items-center justify-between">
-                  <span class="font-medium text-gray-800">1.0 Mobile Devices</span>
-                  <span class="px-2 py-0.5 bg-gray-100 text-gray-700 text-xs font-semibold rounded">13%</span>
-                </li>
-                <li class="flex items-center justify-between">
-                  <span class="font-medium text-gray-800">2.0 Networking</span>
-                  <span class="px-2 py-0.5 bg-gray-100 text-gray-700 text-xs font-semibold rounded">23%</span>
-                </li>
-                <li class="flex items-center justify-between">
-                  <span class="font-medium text-gray-800">3.0 Hardware</span>
-                  <span class="px-2 py-0.5 bg-gray-100 text-gray-700 text-xs font-semibold rounded">25%</span>
-                </li>
-                <li class="flex items-center justify-between">
-                  <span class="font-medium text-gray-800">4.0 Virtualization & Cloud Computing</span>
-                  <span class="px-2 py-0.5 bg-gray-100 text-gray-700 text-xs font-semibold rounded">11%</span>
-                </li>
-                <li class="flex items-center justify-between">
-                  <span class="font-medium text-gray-800">5.0 Hardware & Network Troubleshooting</span>
-                  <span class="px-2 py-0.5 bg-gray-100 text-gray-700 text-xs font-semibold rounded">28%</span>
-                </li>
-              </ul>
-            </div>
+              <div class="space-y-2.5 text-sm">
+                <button onclick="openCompTIADomainTab('c1-d1')" class="w-full group flex items-center justify-between p-3 rounded-lg border border-gray-200 hover:border-red-500 hover:bg-red-50/40 transition-all text-left">
+                  <div>
+                    <div class="font-bold text-gray-900 group-hover:text-red-600 transition-colors">1.0 Mobile Devices</div>
+                    <div class="text-xs text-gray-500">Laptop hardware, USB/NFC/SIM, MDM &amp; displays</div>
+                  </div>
+                  <div class="flex items-center gap-2 shrink-0">
+                    <span class="px-2 py-0.5 bg-gray-100 group-hover:bg-red-100 group-hover:text-red-800 text-gray-700 text-xs font-bold rounded">13%</span>
+                    <svg class="w-4 h-4 text-gray-400 group-hover:text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                  </div>
+                </button>
 
-            <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-sm font-semibold text-red-600">
-              <span>Read Core 1 Knowledge Articles</span>
-              <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
-            </div>
-          </a>
+                <button onclick="openCompTIADomainTab('c1-d2')" class="w-full group flex items-center justify-between p-3 rounded-lg border border-gray-200 hover:border-red-500 hover:bg-red-50/40 transition-all text-left">
+                  <div>
+                    <div class="font-bold text-gray-900 group-hover:text-red-600 transition-colors">2.0 Networking</div>
+                    <div class="text-xs text-gray-500">Ports/protocols, TCP/UDP, Wi-Fi, IPv4/DHCP/DNS &amp; tools</div>
+                  </div>
+                  <div class="flex items-center gap-2 shrink-0">
+                    <span class="px-2 py-0.5 bg-gray-100 group-hover:bg-red-100 group-hover:text-red-800 text-gray-700 text-xs font-bold rounded">23%</span>
+                    <svg class="w-4 h-4 text-gray-400 group-hover:text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                  </div>
+                </button>
 
-          <!-- Core 2 Card (Clickable) -->
-          <a href="comptia-core2.html" class="group bg-white rounded-xl border border-gray-200 p-6 shadow-sm hover:shadow-md hover:border-red-500 transition-all flex flex-col justify-between">
+                <button onclick="openCompTIADomainTab('c1-d3')" class="w-full group flex items-center justify-between p-3 rounded-lg border border-gray-200 hover:border-red-500 hover:bg-red-50/40 transition-all text-left">
+                  <div>
+                    <div class="font-bold text-gray-900 group-hover:text-red-600 transition-colors">3.0 Hardware</div>
+                    <div class="text-xs text-gray-500">Cables, RAM, RAID, CPUs, motherboards, PSUs &amp; printers</div>
+                  </div>
+                  <div class="flex items-center gap-2 shrink-0">
+                    <span class="px-2 py-0.5 bg-gray-100 group-hover:bg-red-100 group-hover:text-red-800 text-gray-700 text-xs font-bold rounded">25%</span>
+                    <svg class="w-4 h-4 text-gray-400 group-hover:text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                  </div>
+                </button>
+
+                <button onclick="openCompTIADomainTab('c1-d4')" class="w-full group flex items-center justify-between p-3 rounded-lg border border-gray-200 hover:border-red-500 hover:bg-red-50/40 transition-all text-left">
+                  <div>
+                    <div class="font-bold text-gray-900 group-hover:text-red-600 transition-colors">4.0 Virtualization &amp; Cloud Computing</div>
+                    <div class="text-xs text-gray-500">Type 1/2 hypervisors, VDI, containers &amp; IaaS/PaaS/SaaS</div>
+                  </div>
+                  <div class="flex items-center gap-2 shrink-0">
+                    <span class="px-2 py-0.5 bg-gray-100 group-hover:bg-red-100 group-hover:text-red-800 text-gray-700 text-xs font-bold rounded">11%</span>
+                    <svg class="w-4 h-4 text-gray-400 group-hover:text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                  </div>
+                </button>
+
+                <button onclick="openCompTIADomainTab('c1-d5')" class="w-full group flex items-center justify-between p-3 rounded-lg border border-gray-200 hover:border-red-500 hover:bg-red-50/40 transition-all text-left">
+                  <div>
+                    <div class="font-bold text-gray-900 group-hover:text-red-600 transition-colors">5.0 Hardware &amp; Network Troubleshooting</div>
+                    <div class="text-xs text-gray-500">6-step methodology, POST, RAID, displays, mobile &amp; printers</div>
+                  </div>
+                  <div class="flex items-center gap-2 shrink-0">
+                    <span class="px-2 py-0.5 bg-gray-100 group-hover:bg-red-100 group-hover:text-red-800 text-gray-700 text-xs font-bold rounded">28%</span>
+                    <svg class="w-4 h-4 text-gray-400 group-hover:text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Core 2 Card -->
+          <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between border-b border-gray-100 pb-4 mb-4">
                 <div>
-                  <h3 class="text-lg font-bold text-gray-900 group-hover:text-red-600 transition-colors">Core 2 (220-1202)</h3>
-                  <p class="text-xs text-gray-500">Software, Security & Operations</p>
+                  <h3 class="text-lg font-bold text-gray-900">Core 2 (220-1202)</h3>
+                  <p class="text-xs text-gray-500">Software, Security &amp; Operations</p>
                 </div>
                 <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-red-50 text-red-700">
-                  Exam Objectives
+                  4 Domains
                 </span>
               </div>
 
-              <ul class="space-y-3 text-sm text-gray-600 mb-6">
-                <li class="flex items-center justify-between">
-                  <span class="font-medium text-gray-800">1.0 Operating Systems</span>
-                  <span class="px-2 py-0.5 bg-gray-100 text-gray-700 text-xs font-semibold rounded">28%</span>
-                </li>
-                <li class="flex items-center justify-between">
-                  <span class="font-medium text-gray-800">2.0 Security</span>
-                  <span class="px-2 py-0.5 bg-gray-100 text-gray-700 text-xs font-semibold rounded">28%</span>
-                </li>
-                <li class="flex items-center justify-between">
-                  <span class="font-medium text-gray-800">3.0 Software Troubleshooting</span>
-                  <span class="px-2 py-0.5 bg-gray-100 text-gray-700 text-xs font-semibold rounded">23%</span>
-                </li>
-                <li class="flex items-center justify-between">
-                  <span class="font-medium text-gray-800">4.0 Operational Procedures</span>
-                  <span class="px-2 py-0.5 bg-gray-100 text-gray-700 text-xs font-semibold rounded">21%</span>
-                </li>
-              </ul>
-            </div>
+              <div class="space-y-3 text-sm">
+                <button onclick="openCompTIADomainTab('c2-d1')" class="w-full group flex items-center justify-between p-3.5 rounded-lg border border-gray-200 hover:border-red-500 hover:bg-red-50/40 transition-all text-left">
+                  <div>
+                    <div class="font-bold text-gray-900 group-hover:text-red-600 transition-colors">1.0 Operating Systems</div>
+                    <div class="text-xs text-gray-500">Windows editions/tools/CLI, macOS, Linux &amp; installations</div>
+                  </div>
+                  <div class="flex items-center gap-2 shrink-0">
+                    <span class="px-2 py-0.5 bg-gray-100 group-hover:bg-red-100 group-hover:text-red-800 text-gray-700 text-xs font-bold rounded">28%</span>
+                    <svg class="w-4 h-4 text-gray-400 group-hover:text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                  </div>
+                </button>
 
-            <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-sm font-semibold text-red-600">
-              <span>Read Core 2 Knowledge Articles</span>
-              <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
+                <button onclick="openCompTIADomainTab('c2-d2')" class="w-full group flex items-center justify-between p-3.5 rounded-lg border border-gray-200 hover:border-red-500 hover:bg-red-50/40 transition-all text-left">
+                  <div>
+                    <div class="font-bold text-gray-900 group-hover:text-red-600 transition-colors">2.0 Security</div>
+                    <div class="text-xs text-gray-500">IAM/MFA, Active Directory, social engineering, malware &amp; mobile</div>
+                  </div>
+                  <div class="flex items-center gap-2 shrink-0">
+                    <span class="px-2 py-0.5 bg-gray-100 group-hover:bg-red-100 group-hover:text-red-800 text-gray-700 text-xs font-bold rounded">28%</span>
+                    <svg class="w-4 h-4 text-gray-400 group-hover:text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                  </div>
+                </button>
+
+                <button onclick="openCompTIADomainTab('c2-d3')" class="w-full group flex items-center justify-between p-3.5 rounded-lg border border-gray-200 hover:border-red-500 hover:bg-red-50/40 transition-all text-left">
+                  <div>
+                    <div class="font-bold text-gray-900 group-hover:text-red-600 transition-colors">3.0 Software Troubleshooting</div>
+                    <div class="text-xs text-gray-500">BSOD/boot recovery, mobile OS bugs &amp; browser security issues</div>
+                  </div>
+                  <div class="flex items-center gap-2 shrink-0">
+                    <span class="px-2 py-0.5 bg-gray-100 group-hover:bg-red-100 group-hover:text-red-800 text-gray-700 text-xs font-bold rounded">23%</span>
+                    <svg class="w-4 h-4 text-gray-400 group-hover:text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                  </div>
+                </button>
+
+                <button onclick="openCompTIADomainTab('c2-d4')" class="w-full group flex items-center justify-between p-3.5 rounded-lg border border-gray-200 hover:border-red-500 hover:bg-red-50/40 transition-all text-left">
+                  <div>
+                    <div class="font-bold text-gray-900 group-hover:text-red-600 transition-colors">4.0 Operational Procedures</div>
+                    <div class="text-xs text-gray-500">SOPs, change management, backups, ESD/safety, scripting &amp; AI</div>
+                  </div>
+                  <div class="flex items-center gap-2 shrink-0">
+                    <span class="px-2 py-0.5 bg-gray-100 group-hover:bg-red-100 group-hover:text-red-800 text-gray-700 text-xs font-bold rounded">21%</span>
+                    <svg class="w-4 h-4 text-gray-400 group-hover:text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                  </div>
+                </button>
+              </div>
             </div>
-          </a>
+          </div>
 
         </div>
       </div>
 
-      <!-- NEW SECTION: Free Study Resources -->
+      <!-- Free Study Resources -->
       <div>
         <h2 class="text-xl font-bold text-gray-900 mb-6 flex items-center gap-2">
           <span class="w-2.5 h-2.5 bg-red-600 rounded-full"></span>
-          Free Study Resources & Playlists
+          Free Study Resources &amp; Playlists
         </h2>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -277,10 +326,10 @@
                 <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-100 text-red-800">
                   YouTube Playlist
                 </span>
-                <span class="text-xs text-gray-500">Core 1 & 2</span>
+                <span class="text-xs text-gray-500">Core 1 &amp; 2</span>
               </div>
               <h3 class="text-lg font-bold text-gray-900 mb-1">
-                CompTIA A+ 1201 & 1202 Training Course
+                CompTIA A+ 1201 &amp; 1202 Training Course
               </h3>
               <p class="text-sm font-semibold text-red-600 mb-3">
                 By BurningIceTech
@@ -308,6 +357,1160 @@
   <footer class="bg-white border-t border-gray-200 py-6 text-center text-sm text-gray-500">
     &copy; 2026 Charisma. All rights reserved.
   </footer>
+
+  <!-- ===================================================================== -->
+  <!-- HIDDEN TEMPLATES FOR EACH COMPTIA A+ DOMAIN'S NEW BROWSER TAB         -->
+  <!-- ===================================================================== -->
+
+  <!-- CORE 1 - DOMAIN 1: MOBILE DEVICES (13%) -->
+  <template id="tpl-c1-d1">
+    <div class="bg-gradient-to-r from-red-700 to-rose-700 rounded-2xl p-8 text-white shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="px-3 py-1 rounded-full text-xs font-bold bg-white/20 uppercase tracking-wider">Core 1 (220-1201) • Domain 1 of 5</span>
+        <span class="px-3 py-1 rounded-full text-sm font-bold bg-white text-red-800">Exam Weighting: 13%</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold mt-4">1.0 Mobile Devices</h1>
+      <p class="text-red-100 text-lg mt-2">Laptop hardware replacement, mobile accessories &amp; ports, cellular/Wi-Fi/Bluetooth/NFC connectivity, and MDM/MAM synchronization.</p>
+    </div>
+
+    <div class="bg-red-50 border border-red-200 rounded-2xl p-6">
+      <h2 class="text-lg font-bold text-red-950 mb-3">Covered Exam Objectives</h2>
+      <ul class="space-y-2 text-base text-red-900 list-disc pl-5">
+        <li><strong>1.1</strong> Monitor mobile device hardware and use appropriate replacement techniques (Battery, Keyboard, SODIMM RAM, 2.5"/M.2/mSATA drives, Wi-Fi antennas, biometrics).</li>
+        <li><strong>1.2</strong> Compare and contrast accessories and connectivity options (USB-C, Lightning, NFC, Bluetooth, tethering/hotspot, port replicators vs. docking stations).</li>
+        <li><strong>1.3</strong> Configure basic mobile device network connectivity and provide application support (3G/4G/5G, SIM/eSIM, GPS, MDM/MAM, Autodiscover mail sync).</li>
+      </ul>
+    </div>
+
+    <!-- Visual Diagram: Laptop Display Antenna & Internal Components -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold uppercase tracking-wider text-red-700">Hardware Architecture</span>
+        <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">Laptop Wi-Fi Antenna &amp; Component Layout</h3>
+        <svg viewBox="0 0 420 220" class="w-full h-auto">
+          <!-- Laptop Lid -->
+          <rect x="60" y="15" width="300" height="115" rx="8" fill="#1e293b" stroke="#475569" stroke-width="2" />
+          <rect x="75" y="28" width="270" height="90" rx="4" fill="#0f172a" />
+          <text x="210" y="76" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="bold">LCD / OLED Display Panel</text>
+          <!-- Webcam top center -->
+          <circle cx="210" cy="21" r="3" fill="#38bdf8" />
+          <text x="255" y="24" fill="#38bdf8" font-size="9">Webcam / Mic</text>
+          <!-- Antenna Wires around bezel -->
+          <path d="M 165 130 L 165 122 L 68 122 L 68 35" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="4,2" />
+          <path d="M 255 130 L 255 122 L 352 122 L 352 35" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="4,2" />
+          <text x="115" y="114" fill="#fbbf24" font-size="9" font-weight="bold">Aux Wi-Fi Antenna</text>
+          <text x="295" y="114" fill="#f87171" font-size="9" font-weight="bold">Main Wi-Fi Antenna</text>
+          <!-- Laptop Base -->
+          <rect x="45" y="135" width="330" height="72" rx="8" fill="#334155" />
+          <rect x="145" y="145" width="130" height="35" rx="4" fill="#0284c7" />
+          <text x="210" y="166" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="bold">Mini-PCIe / M.2 Wi-Fi Card</text>
+          <rect x="60" y="148" width="70" height="45" rx="4" fill="#15803d" />
+          <text x="95" y="174" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="bold">SO-DIMM</text>
+          <rect x="290" y="148" width="70" height="45" rx="4" fill="#b45309" />
+          <text x="325" y="174" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="bold">M.2 NVMe</text>
+        </svg>
+        <p class="text-sm text-gray-600 mt-3"><strong>Exam Tip:</strong> Laptop Wi-Fi antennas consist of two wires routed around the edges of the display bezel to maximize signal reception. Always reconnect both antenna leads when replacing a wireless card.</p>
+      </div>
+
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold uppercase tracking-wider text-red-700">Connectivity &amp; Accessories</span>
+        <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">Quick-Reference Mobile Specs</h3>
+        <div class="overflow-x-auto border border-gray-200 rounded-xl">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-gray-50 font-bold border-b border-gray-200">
+              <tr>
+                <th class="py-2.5 px-3">Feature / Tech</th>
+                <th class="py-2.5 px-3">Key Exam Takeaway</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr>
+                <td class="py-2.5 px-3 font-semibold">NFC</td>
+                <td class="py-2.5 px-3">Operates at <strong>13.56 MHz</strong>; contactless payments &amp; tap-to-pair Bluetooth.</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 px-3 font-semibold">Port Replicator vs. Docking Station</td>
+                <td class="py-2.5 px-3">Port replicator extends basic ports; Docking station adds expansion slots, drives &amp; power.</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 px-3 font-semibold">SIM vs. eSIM</td>
+                <td class="py-2.5 px-3">Physical card vs. embedded chip activated over-the-air (OTA).</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 px-3 font-semibold">MDM vs. MAM</td>
+                <td class="py-2.5 px-3">MDM enforces full-device policies &amp; remote wipe; MAM isolates corporate app containers.</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 px-3 font-semibold">Autodiscover</td>
+                <td class="py-2.5 px-3">Uses special DNS records to auto-configure corporate email settings on mobile devices.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Detailed Notes -->
+    <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm space-y-6 text-base leading-relaxed">
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">Laptop Hardware Replacement &amp; Input Devices</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>Battery Safety:</strong> Laptops use rechargeable Lithium-ion packs. Always power off the laptop and unplug AC power before replacing. Never use a swollen battery—contact the manufacturer for hazardous disposal instructions.</li>
+          <li><strong>Keyboards &amp; Trackpads:</strong> Connect to the motherboard via flat ribbon cables; configure regional input layout and touchpad sensitivity in OS settings after replacement.</li>
+          <li><strong>Laptop RAM &amp; Storage:</strong> Laptops use <strong>SO-DIMM</strong> memory modules (must match motherboard DDR generation) and <strong>2.5-inch</strong> drives, <strong>mSATA</strong>, or <strong>M.2</strong> SSDs.</li>
+          <li><strong>Pointing &amp; Biometric Components:</strong> Trackpads, TrackPoints (embedded keyboard nub), drawing pads, fingerprint readers, and near-field scanners.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">Connections, Cellular Generations &amp; Synchronization</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>Connectors:</strong> USB-C (reversible, modern standard), microUSB/miniUSB (legacy), and Apple Lightning (transitioned to USB-C due to EU regulations).</li>
+          <li><strong>Cellular Speeds:</strong> 3G (~7.2 Mbps), 4G LTE (up to 300 Mbps), and 5G (up to 10 Gbps). Tethering shares cellular data via USB, Bluetooth, or Wi-Fi Hotspot.</li>
+          <li><strong>Airplane Mode &amp; Location:</strong> Airplane mode disables cellular, Wi-Fi, GPS, Bluetooth, and NFC. Location services combine orbital GPS satellites with cellular tower triangulation.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Recommended Videos -->
+    <div class="bg-slate-900 text-white rounded-2xl p-6">
+      <div class="text-red-400 text-xs font-bold uppercase tracking-wider mb-1">Recommended Study Videos</div>
+      <h3 class="text-xl font-bold mb-4">Core 1 Domain 1 Video Resources</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <a href="https://youtube.com/playlist?list=PLG49S3nxzAnnes8ZGI-OBlKEukHCX46N8&si=lXqsESrnuTj-IbcY" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">Professor Messer 220-1201</div>
+          <div class="text-base font-bold mt-1">Domain 1.0: Mobile Devices Playlist &rarr;</div>
+        </a>
+        <a href="https://youtube.com/playlist?list=PLc6LqxQFwub_mlYYO4r3MrRKBf-9s84Yq&si=sHZ8ISUhh3LrnFna" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">BurningIceTech 1201</div>
+          <div class="text-base font-bold mt-1">Visual Mobile Hardware &amp; Connectivity Demos &rarr;</div>
+        </a>
+      </div>
+    </div>
+  </template>
+
+  <!-- CORE 1 - DOMAIN 2: NETWORKING (23%) -->
+  <template id="tpl-c1-d2">
+    <div class="bg-gradient-to-r from-red-700 to-rose-700 rounded-2xl p-8 text-white shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="px-3 py-1 rounded-full text-xs font-bold bg-white/20 uppercase tracking-wider">Core 1 (220-1201) • Domain 2 of 5</span>
+        <span class="px-3 py-1 rounded-full text-sm font-bold bg-white text-red-800">Exam Weighting: 23%</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold mt-4">2.0 Networking</h1>
+      <p class="text-red-100 text-lg mt-2">TCP/UDP ports &amp; protocols, Wi-Fi standards &amp; frequencies, DNS/DHCP/VLAN/VPN, networking hardware, and cable crimping/testing tools.</p>
+    </div>
+
+    <div class="bg-red-50 border border-red-200 rounded-2xl p-6">
+      <h2 class="text-lg font-bold text-red-950 mb-3">Covered Exam Objectives</h2>
+      <ul class="space-y-2 text-base text-red-900 list-disc pl-5">
+        <li><strong>2.1</strong> Compare and contrast TCP and UDP ports, protocols, and their purposes.</li>
+        <li><strong>2.2</strong> Explain wireless networking technologies (2.4 GHz, 5 GHz, 6 GHz, channels 1/6/11, 802.11a/b/g/n/ac/ax/be).</li>
+        <li><strong>2.3 &amp; 2.4</strong> Summarize services provided by networked hosts (Web, DNS A/AAAA/MX/TXT, DKIM/SPF/DMARC, DHCP DORA, SMB, LDAP, Syslog, NTP, UTM, Load Balancers).</li>
+        <li><strong>2.5, 2.6, 2.7 &amp; 2.8</strong> Networking hardware (Router, Managed/Unmanaged Switch, PoE, AP, Modem/ONT), IPv4 private ranges, APIPA, PAN/LAN/WLAN/MAN/WAN/SAN, and network tools.</li>
+      </ul>
+    </div>
+
+    <!-- Visuals: Ports Table & DHCP DORA Diagram -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold uppercase tracking-wider text-red-700">Must-Memorize Cheat Sheet</span>
+        <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">High-Yield Exam Ports &amp; Protocols</h3>
+        <div class="overflow-x-auto border border-gray-200 rounded-xl">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <thead class="bg-gray-50 font-bold border-b border-gray-200">
+              <tr>
+                <th class="py-2 px-3">Port(s)</th>
+                <th class="py-2 px-3">Protocol</th>
+                <th class="py-2 px-3">Purpose</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr><td class="py-1.5 px-3 font-bold text-red-700">20 / 21</td><td class="py-1.5 px-3 font-semibold">FTP</td><td class="py-1.5 px-3">File Transfer Protocol (unencrypted)</td></tr>
+              <tr><td class="py-1.5 px-3 font-bold text-red-700">22</td><td class="py-1.5 px-3 font-semibold">SSH</td><td class="py-1.5 px-3">Encrypted remote CLI terminal</td></tr>
+              <tr><td class="py-1.5 px-3 font-bold text-red-700">23</td><td class="py-1.5 px-3 font-semibold">Telnet</td><td class="py-1.5 px-3">Unencrypted remote CLI (legacy)</td></tr>
+              <tr><td class="py-1.5 px-3 font-bold text-red-700">25</td><td class="py-1.5 px-3 font-semibold">SMTP</td><td class="py-1.5 px-3">Outgoing email routing</td></tr>
+              <tr><td class="py-1.5 px-3 font-bold text-red-700">53</td><td class="py-1.5 px-3 font-semibold">DNS</td><td class="py-1.5 px-3">Domain name to IP resolution</td></tr>
+              <tr><td class="py-1.5 px-3 font-bold text-red-700">67 / 68</td><td class="py-1.5 px-3 font-semibold">DHCP</td><td class="py-1.5 px-3">Automatic IP lease assignment</td></tr>
+              <tr><td class="py-1.5 px-3 font-bold text-red-700">80 / 443</td><td class="py-1.5 px-3 font-semibold">HTTP / HTTPS</td><td class="py-1.5 px-3">Web traffic (plain vs. TLS encrypted)</td></tr>
+              <tr><td class="py-1.5 px-3 font-bold text-red-700">110 / 995</td><td class="py-1.5 px-3 font-semibold">POP3 / POP3S</td><td class="py-1.5 px-3">Download &amp; delete mail from server</td></tr>
+              <tr><td class="py-1.5 px-3 font-bold text-red-700">123 / 4460</td><td class="py-1.5 px-3 font-semibold">NTP / NTS</td><td class="py-1.5 px-3">Network clock synchronization</td></tr>
+              <tr><td class="py-1.5 px-3 font-bold text-red-700">137–139</td><td class="py-1.5 px-3 font-semibold">NetBIOS/NetBT</td><td class="py-1.5 px-3">Legacy local name resolution</td></tr>
+              <tr><td class="py-1.5 px-3 font-bold text-red-700">143 / 993</td><td class="py-1.5 px-3 font-semibold">IMAP / IMAPS</td><td class="py-1.5 px-3">Sync mail across multiple devices</td></tr>
+              <tr><td class="py-1.5 px-3 font-bold text-red-700">389</td><td class="py-1.5 px-3 font-semibold">LDAP</td><td class="py-1.5 px-3">Directory services &amp; authentication</td></tr>
+              <tr><td class="py-1.5 px-3 font-bold text-red-700">445</td><td class="py-1.5 px-3 font-semibold">SMB / CIFS</td><td class="py-1.5 px-3">Windows file &amp; printer sharing</td></tr>
+              <tr><td class="py-1.5 px-3 font-bold text-red-700">3389</td><td class="py-1.5 px-3 font-semibold">RDP</td><td class="py-1.5 px-3">Windows Remote Desktop GUI</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-red-700">Protocol Sequence &amp; Wi-Fi</span>
+          <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">DHCP 4-Step Process (DORA) &amp; Private IPs</h3>
+          <svg viewBox="0 0 420 185" class="w-full h-auto">
+            <rect x="10" y="15" width="95" height="155" rx="8" fill="#0f172a" />
+            <text x="57" y="95" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="bold">DHCP Client</text>
+            <rect x="315" y="15" width="95" height="155" rx="8" fill="#b91c1c" />
+            <text x="362" y="95" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="bold">DHCP Server</text>
+
+            <line x1="105" y1="35" x2="310" y2="35" stroke="#0284c7" stroke-width="2" />
+            <polygon points="315,35 305,30 305,40" fill="#0284c7" />
+            <text x="210" y="28" text-anchor="middle" fill="#0369a1" font-size="10" font-weight="bold">1. DISCOVER (Broadcast)</text>
+
+            <line x1="315" y1="72" x2="110" y2="72" stroke="#15803d" stroke-width="2" />
+            <polygon points="105,72 115,67 115,77" fill="#15803d" />
+            <text x="210" y="65" text-anchor="middle" fill="#15803d" font-size="10" font-weight="bold">2. OFFER (Unicast)</text>
+
+            <line x1="105" y1="112" x2="310" y2="112" stroke="#0284c7" stroke-width="2" />
+            <polygon points="315,112 305,107 305,117" fill="#0284c7" />
+            <text x="210" y="105" text-anchor="middle" fill="#0369a1" font-size="10" font-weight="bold">3. REQUEST (Broadcast)</text>
+
+            <line x1="315" y1="150" x2="110" y2="150" stroke="#15803d" stroke-width="2" />
+            <polygon points="105,150 115,145 115,155" fill="#15803d" />
+            <text x="210" y="143" text-anchor="middle" fill="#15803d" font-size="10" font-weight="bold">4. ACK (Unicast)</text>
+          </svg>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs space-y-1.5 mt-3">
+          <div class="font-bold text-gray-900 text-sm">RFC 1918 Private IPv4 Ranges &amp; APIPA</div>
+          <div><strong>Class A:</strong> <code>10.0.0.0 – 10.255.255.255</code> (Mask: <code>255.0.0.0</code>)</div>
+          <div><strong>Class B:</strong> <code>172.16.0.0 – 172.31.255.255</code> (Mask: <code>255.255.0.0</code>)</div>
+          <div><strong>Class C:</strong> <code>192.168.0.0 – 192.168.255.255</code> (Mask: <code>255.255.255.0</code>)</div>
+          <div class="text-rose-700 font-semibold"><strong>APIPA (DHCP Failure):</strong> <code>169.254.0.1 – 169.254.255.254</code></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Full Notes -->
+    <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm space-y-6 text-base leading-relaxed">
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">Wireless Standards, Bands &amp; Channels</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>Frequency Bands:</strong> <em>2.4 GHz</em> has longer range and wall penetration but high congestion (only 3 non-overlapping channels: <strong>1, 6, and 11</strong>). <em>5 GHz</em> offers faster speeds and 23 non-overlapping channels with shorter range. <em>6 GHz</em> (Wi-Fi 6E/7) delivers ultra-fast, low-congestion connectivity.</li>
+          <li><strong>802.11 Standards:</strong> <code>802.11a</code> (5 GHz, 54 Mbps), <code>802.11b</code> (2.4 GHz, 11 Mbps), <code>802.11g</code> (2.4 GHz, 54 Mbps), <code>802.11n</code> (2.4/5 GHz, 600 Mbps, introduces <strong>MIMO</strong>), <code>802.11ac</code> (5 GHz, 6.9 Gbps, MU-MIMO), <code>802.11ax</code> / Wi-Fi 6 (2.4/5 GHz, 9.6 Gbps, UL-MIMO), and <code>802.11be</code> / Wi-Fi 7 (2.4/5/6 GHz, 46 Gbps, Multi-Link Operation).</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">DNS Records, Email Security, Hardware &amp; Tools</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>DNS Record Types:</strong> <code>A</code> (maps hostname to IPv4), <code>AAAA</code> (maps hostname to IPv6), <code>MX</code> (directs domain email to mail servers), and <code>TXT</code> (stores verification and email security policies).</li>
+          <li><strong>Email Authentication:</strong> <strong>SPF</strong> lists authorized sending mail servers; <strong>DKIM</strong> cryptographically signs emails against tampering; <strong>DMARC</strong> tells receiving servers whether to reject or quarantine emails failing SPF/DKIM.</li>
+          <li><strong>Networking Hardware:</strong> <em>Hub</em> (legacy, half-duplex, single collision domain), <em>Switch</em> (full-duplex, forwards frames via MAC address table; Managed vs. Unmanaged), <em>PoE</em> (PoE 15.4W, PoE+ 25W, PoE++ 73W), <em>Router</em> (Layer 3 packet routing + NAT), <em>ONT</em> (fiber optic termination), <em>UTM</em> (all-in-one firewall/IDS/IPS/content filter), and <em>Load Balancer</em>.</li>
+          <li><strong>Cable &amp; Network Tools:</strong> <em>Crimper</em> (attaches RJ45 connectors), <em>Cable Stripper</em>, <em>Toner Probe</em> (traces cables via audible tone), <em>Punchdown Tool</em> (terminates wires into IDC patch panels/jacks), <em>Cable Tester</em>, <em>Loopback Plug</em> (tests NIC/switch ports), <em>Network Tap</em> (passive packet capture), and <em>Wi-Fi Analyzer</em>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Recommended Videos -->
+    <div class="bg-slate-900 text-white rounded-2xl p-6">
+      <div class="text-red-400 text-xs font-bold uppercase tracking-wider mb-1">Recommended Study Videos</div>
+      <h3 class="text-xl font-bold mb-4">Core 1 Domain 2 Video Resources</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <a href="https://youtube.com/playlist?list=PLG49S3nxzAnnes8ZGI-OBlKEukHCX46N8&si=lXqsESrnuTj-IbcY" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">Professor Messer 220-1201</div>
+          <div class="text-base font-bold mt-1">Domain 2.0: Networking Playlist &rarr;</div>
+        </a>
+        <a href="https://youtube.com/playlist?list=PLc6LqxQFwub_mlYYO4r3MrRKBf-9s84Yq&si=sHZ8ISUhh3LrnFna" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">BurningIceTech 1201</div>
+          <div class="text-base font-bold mt-1">Subnetting, Ports &amp; Cabling Visuals &rarr;</div>
+        </a>
+      </div>
+    </div>
+  </template>
+
+  <!-- CORE 1 - DOMAIN 3: HARDWARE (25%) -->
+  <template id="tpl-c1-d3">
+    <div class="bg-gradient-to-r from-red-700 to-rose-700 rounded-2xl p-8 text-white shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="px-3 py-1 rounded-full text-xs font-bold bg-white/20 uppercase tracking-wider">Core 1 (220-1201) • Domain 3 of 5</span>
+        <span class="px-3 py-1 rounded-full text-sm font-bold bg-white text-red-800">Exam Weighting: 25%</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold mt-4">3.0 Hardware</h1>
+      <p class="text-red-100 text-lg mt-2">Display panels (TN/IPS/VA/OLED), cables &amp; connectors, RAM (DIMM/SODIMM/ECC), RAID 0/1/5/6/10, CPUs (LGA/PGA), PSUs, and Laser/Inkjet/Thermal printers.</p>
+    </div>
+
+    <div class="bg-red-50 border border-red-200 rounded-2xl p-6">
+      <h2 class="text-lg font-bold text-red-950 mb-3">Covered Exam Objectives</h2>
+      <ul class="space-y-2 text-base text-red-900 list-disc pl-5">
+        <li><strong>3.1 &amp; 3.2</strong> Display technologies (LCD TN/IPS/VA, OLED, Mini-LED) and peripheral/video/storage cables (USB, Thunderbolt, HDMI, DisplayPort MST, DVI, VGA, SATA/eSATA, Cat5e–Cat8, Fiber).</li>
+        <li><strong>3.3 &amp; 3.4</strong> RAM characteristics (DIMM vs. SODIMM, DDR3–DDR5, ECC RDIMM vs. UDIMM) and storage devices (HDD, NVMe M.2 SSD, RAID 0, 1, 5, 6, 10).</li>
+        <li><strong>3.5 &amp; 3.6</strong> Motherboards (ATX/mATX/ITX, PCIe, P1 power), CPUs (PGA vs. LGA, x86/x64/ARM, Hyper-Threading/SMT), BIOS/UEFI, and Power Supplies (120V/240V, 3.3V/5V/12V).</li>
+        <li><strong>3.7 &amp; 3.8</strong> Multifunction devices &amp; printer maintenance (7-step Laser imaging process, Inkjet, Thermal, Impact dot-matrix).</li>
+      </ul>
+    </div>
+
+    <!-- Visuals: RAID Table & 7-Step Laser Printing Process -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold uppercase tracking-wider text-red-700">Storage Redundancy Matrix</span>
+        <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">RAID Levels Comparison (0, 1, 5, 6, 10)</h3>
+        <div class="overflow-x-auto border border-gray-200 rounded-xl">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <thead class="bg-gray-50 font-bold border-b border-gray-200">
+              <tr>
+                <th class="py-2 px-3">RAID</th>
+                <th class="py-2 px-3">Min Drives</th>
+                <th class="py-2 px-3">Fault Tolerance &amp; Key Trait</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr>
+                <td class="py-2 px-3 font-bold text-red-700">RAID 0</td>
+                <td class="py-2 px-3">2</td>
+                <td class="py-2 px-3"><strong>Striping:</strong> Max speed; <em>zero</em> fault tolerance (1 drive fails = total data loss).</td>
+              </tr>
+              <tr>
+                <td class="py-2 px-3 font-bold text-red-700">RAID 1</td>
+                <td class="py-2 px-3">2</td>
+                <td class="py-2 px-3"><strong>Mirroring:</strong> 100% duplicate copy; survives 1 drive failure (50% capacity).</td>
+              </tr>
+              <tr>
+                <td class="py-2 px-3 font-bold text-red-700">RAID 5</td>
+                <td class="py-2 px-3">3</td>
+                <td class="py-2 px-3"><strong>Striping + Single Parity:</strong> Survives 1 drive failure; balanced speed &amp; storage.</td>
+              </tr>
+              <tr>
+                <td class="py-2 px-3 font-bold text-red-700">RAID 6</td>
+                <td class="py-2 px-3">4</td>
+                <td class="py-2 px-3"><strong>Striping + Double Parity:</strong> Survives any <strong>2 simultaneous</strong> drive failures.</td>
+              </tr>
+              <tr>
+                <td class="py-2 px-3 font-bold text-red-700">RAID 10</td>
+                <td class="py-2 px-3">4</td>
+                <td class="py-2 px-3"><strong>Stripe of Mirrors (1+0):</strong> Fastest speed + high fault tolerance (databases).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold uppercase tracking-wider text-red-700">Laser Printer Imaging Process</span>
+        <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">7 Steps of Laser Printing</h3>
+        <svg viewBox="0 0 420 225" class="w-full h-auto">
+          <g font-family="sans-serif" text-anchor="middle">
+            <rect x="10" y="10" width="125" height="44" rx="6" fill="#0f172a" />
+            <text x="72" y="29" fill="#38bdf8" font-size="11" font-weight="bold">1. Processing</text>
+            <text x="72" y="43" fill="#cbd5e1" font-size="9">Bitmap image created</text>
+
+            <rect x="148" y="10" width="125" height="44" rx="6" fill="#0369a1" />
+            <text x="210" y="29" fill="#ffffff" font-size="11" font-weight="bold">2. Charging</text>
+            <text x="210" y="43" fill="#bae6fd" font-size="9">Uniform negative charge</text>
+
+            <rect x="285" y="10" width="125" height="44" rx="6" fill="#0284c7" />
+            <text x="347" y="29" fill="#ffffff" font-size="11" font-weight="bold">3. Exposing</text>
+            <text x="347" y="43" fill="#e0f2fe" font-size="9">Laser writes image on drum</text>
+
+            <rect x="285" y="85" width="125" height="44" rx="6" fill="#0d9488" />
+            <text x="347" y="104" fill="#ffffff" font-size="11" font-weight="bold">4. Developing</text>
+            <text x="347" y="118" fill="#ccfbf1" font-size="9">Toner sticks to laser areas</text>
+
+            <rect x="148" y="85" width="125" height="44" rx="6" fill="#15803d" />
+            <text x="210" y="104" fill="#ffffff" font-size="11" font-weight="bold">5. Transferring</text>
+            <text x="210" y="118" fill="#dcfce7" font-size="9">Toner moves onto paper</text>
+
+            <rect x="10" y="85" width="125" height="44" rx="6" fill="#b91c1c" />
+            <text x="72" y="104" fill="#ffffff" font-size="11" font-weight="bold">6. Fusing</text>
+            <text x="72" y="118" fill="#fee2e2" font-size="9">Heat + pressure melt toner</text>
+
+            <rect x="120" y="160" width="180" height="44" rx="6" fill="#475569" />
+            <text x="210" y="179" fill="#ffffff" font-size="11" font-weight="bold">7. Cleaning</text>
+            <text x="210" y="193" fill="#f1f5f9" font-size="9">Scraper removes excess toner &amp; charge</text>
+
+            <!-- Flow Arrows -->
+            <line x1="135" y1="32" x2="148" y2="32" stroke="#64748b" stroke-width="2" />
+            <line x1="273" y1="32" x2="285" y2="32" stroke="#64748b" stroke-width="2" />
+            <line x1="347" y1="54" x2="347" y2="85" stroke="#64748b" stroke-width="2" />
+            <line x1="285" y1="107" x2="273" y2="107" stroke="#64748b" stroke-width="2" />
+            <line x1="148" y1="107" x2="135" y2="107" stroke="#64748b" stroke-width="2" />
+            <line x1="72" y1="129" x2="72" y2="182" stroke="#64748b" stroke-width="2" />
+            <line x1="72" y1="182" x2="120" y2="182" stroke="#64748b" stroke-width="2" />
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Full Notes -->
+    <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm space-y-6 text-base leading-relaxed">
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">Displays, Cables &amp; Connectors</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>LCD Panels vs. OLED:</strong> <em>TN</em> (fastest response time, narrow viewing angles), <em>IPS</em> (best color accuracy &amp; wide viewing angles), <em>VA</em> (highest LCD contrast ratio), and <em>OLED</em> (self-lit pixels, no backlight, true blacks, susceptible to burn-in). Older CCFL LCDs require an <em>inverter</em> (DC to AC).</li>
+          <li><strong>Video &amp; Peripheral Cables:</strong> <em>DisplayPort</em> supports <strong>MST (Multi-Stream Transport)</strong> for daisy-chaining monitors; <em>HDMI</em> carries audio/video with HDCP; <em>Thunderbolt 3+</em> uses USB-C at 40 Gbps; <em>VGA</em> (15-pin analog) and <em>DVI</em> (DVI-A, DVI-D, DVI-I) do <strong>not</strong> carry audio.</li>
+          <li><strong>Ethernet &amp; Twisted Pair:</strong> <em>UTP</em> (standard) vs. <em>STP</em> (foil/braid shielding against EMI; requires grounding). Cat 5 (100 Mbps), Cat 5e (1 Gbps), Cat 6 (10 Gbps up to 55 m), Cat 6A (10 Gbps up to 100 m), Cat 8 (40 Gbps up to 30 m). Use <em>Plenum-rated</em> cables inside HVAC air spaces.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">RAM, Motherboards, CPUs &amp; Power Supplies</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>RAM &amp; ECC:</strong> Desktops use <strong>DIMM</strong>; laptops use <strong>SO-DIMM</strong>. Server <em>ECC RAM</em> detects and corrects single-bit memory errors (never mix ECC and non-ECC or UDIMM and RDIMM).</li>
+          <li><strong>CPUs &amp; Sockets:</strong> AMD traditionally uses <strong>PGA</strong> (pins on CPU); Intel uses <strong>LGA</strong> (pins on motherboard socket). <code>x86</code> (32-bit, 4 GB RAM cap) vs. <code>x64</code> (64-bit) vs. <code>ARM</code> (low-power mobile/Apple Silicon). Intel <em>Hyper-Threading</em> / AMD <em>SMT</em> run two threads per physical core.</li>
+          <li><strong>Power Supplies (PSU):</strong> Converts 110–120 VAC (North America) or 220–240 VAC (Europe) into <strong>+3.3V, +5V, and +12V DC</strong>. Connects to the motherboard via the <strong>20+4-pin P1</strong> connector.</li>
+          <li><strong>Other Printer Types:</strong> <em>Inkjet</em> (liquid ink nozzles; clean printheads &amp; calibrate), <em>Thermal</em> (heats chemically treated thermal receipt paper; clean heating element), and <em>Impact / Dot-Matrix</em> (pins strike ink ribbon against multipart carbon forms; replace ribbon/printhead).</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Recommended Videos -->
+    <div class="bg-slate-900 text-white rounded-2xl p-6">
+      <div class="text-red-400 text-xs font-bold uppercase tracking-wider mb-1">Recommended Study Videos</div>
+      <h3 class="text-xl font-bold mb-4">Core 1 Domain 3 Video Resources</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <a href="https://youtube.com/playlist?list=PLG49S3nxzAnnes8ZGI-OBlKEukHCX46N8&si=lXqsESrnuTj-IbcY" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">Professor Messer 220-1201</div>
+          <div class="text-base font-bold mt-1">Domain 3.0: Hardware Playlist &rarr;</div>
+        </a>
+        <a href="https://youtube.com/playlist?list=PLc6LqxQFwub_mlYYO4r3MrRKBf-9s84Yq&si=sHZ8ISUhh3LrnFna" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">BurningIceTech 1201</div>
+          <div class="text-base font-bold mt-1">PC Build, RAID &amp; Printer Mechanics &rarr;</div>
+        </a>
+      </div>
+    </div>
+  </template>
+
+  <!-- CORE 1 - DOMAIN 4: VIRTUALIZATION & CLOUD COMPUTING (11%) -->
+  <template id="tpl-c1-d4">
+    <div class="bg-gradient-to-r from-red-700 to-rose-700 rounded-2xl p-8 text-white shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="px-3 py-1 rounded-full text-xs font-bold bg-white/20 uppercase tracking-wider">Core 1 (220-1201) • Domain 4 of 5</span>
+        <span class="px-3 py-1 rounded-full text-sm font-bold bg-white text-red-800">Exam Weighting: 11%</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold mt-4">4.0 Virtualization and Cloud Computing</h1>
+      <p class="text-red-100 text-lg mt-2">Type 1 vs. Type 2 hypervisors, Containers, VDI, Cloud deployment models (Public/Private/Hybrid/Community), IaaS/PaaS/SaaS, and High Availability.</p>
+    </div>
+
+    <div class="bg-red-50 border border-red-200 rounded-2xl p-6">
+      <h2 class="text-lg font-bold text-red-950 mb-3">Covered Exam Objectives</h2>
+      <ul class="space-y-2 text-base text-red-900 list-disc pl-5">
+        <li><strong>4.1</strong> Explain virtualization concepts (Sandboxing, legacy OS support, Intel VT-x / AMD-V / SLAT, Type 1 vs. Type 2 hypervisors, VDI, Containers, VM Escape).</li>
+        <li><strong>4.2</strong> Summarize cloud computing concepts (Public, Private, Hybrid, Community clouds; IaaS, PaaS, SaaS; Multitenancy, Rapid Elasticity, Metered Utilization, The Nines of Availability).</li>
+      </ul>
+    </div>
+
+    <!-- Visuals: Cloud Responsibility Matrix & Type 1 vs Type 2 -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold uppercase tracking-wider text-red-700">Cloud Service Models</span>
+        <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">On-Premises vs. IaaS, PaaS &amp; SaaS</h3>
+        <div class="overflow-x-auto border border-gray-200 rounded-xl">
+          <table class="w-full text-center text-xs sm:text-sm">
+            <thead class="bg-gray-900 text-white font-bold">
+              <tr>
+                <th class="py-2.5 px-2 text-left">Layer</th>
+                <th class="py-2.5 px-2">On-Site</th>
+                <th class="py-2.5 px-2">IaaS</th>
+                <th class="py-2.5 px-2">PaaS</th>
+                <th class="py-2.5 px-2">SaaS</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200 font-medium">
+              <tr><td class="py-2 px-2 text-left font-bold">Applications &amp; Data</td><td class="bg-sky-100 text-sky-900">You</td><td class="bg-sky-100 text-sky-900">You</td><td class="bg-sky-100 text-sky-900">You</td><td class="bg-slate-200 text-slate-700">Vendor</td></tr>
+              <tr><td class="py-2 px-2 text-left font-bold">Runtime &amp; Middleware</td><td class="bg-sky-100 text-sky-900">You</td><td class="bg-sky-100 text-sky-900">You</td><td class="bg-slate-200 text-slate-700">Vendor</td><td class="bg-slate-200 text-slate-700">Vendor</td></tr>
+              <tr><td class="py-2 px-2 text-left font-bold">Operating System</td><td class="bg-sky-100 text-sky-900">You</td><td class="bg-sky-100 text-sky-900">You</td><td class="bg-slate-200 text-slate-700">Vendor</td><td class="bg-slate-200 text-slate-700">Vendor</td></tr>
+              <tr><td class="py-2 px-2 text-left font-bold">Virtualization &amp; Servers</td><td class="bg-sky-100 text-sky-900">You</td><td class="bg-slate-200 text-slate-700">Vendor</td><td class="bg-slate-200 text-slate-700">Vendor</td><td class="bg-slate-200 text-slate-700">Vendor</td></tr>
+              <tr><td class="py-2 px-2 text-left font-bold">Storage &amp; Networking</td><td class="bg-sky-100 text-sky-900">You</td><td class="bg-slate-200 text-slate-700">Vendor</td><td class="bg-slate-200 text-slate-700">Vendor</td><td class="bg-slate-200 text-slate-700">Vendor</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-gray-600 mt-3"><strong>Examples:</strong> <em>IaaS</em> = AWS EC2 / Azure VMs; <em>PaaS</em> = AWS Elastic Beanstalk (developer focus); <em>SaaS</em> = Salesforce, Microsoft 365, Google Workspace.</p>
+      </div>
+
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold uppercase tracking-wider text-red-700">Virtualization Architecture</span>
+        <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">Type 1 vs. Type 2 Hypervisors &amp; Containers</h3>
+        <svg viewBox="0 0 420 215" class="w-full h-auto">
+          <!-- Type 1 -->
+          <rect x="10" y="10" width="125" height="190" rx="8" fill="#f8fafc" stroke="#cbd5e1" />
+          <text x="72" y="30" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="bold">Type 1 (Bare Metal)</text>
+          <rect x="20" y="42" width="48" height="55" rx="4" fill="#0284c7" />
+          <text x="44" y="73" text-anchor="middle" fill="#fff" font-size="9" font-weight="bold">VM 1</text>
+          <rect x="76" y="42" width="48" height="55" rx="4" fill="#0284c7" />
+          <text x="100" y="73" text-anchor="middle" fill="#fff" font-size="9" font-weight="bold">VM 2</text>
+          <rect x="20" y="105" width="104" height="40" rx="4" fill="#b91c1c" />
+          <text x="72" y="123" text-anchor="middle" fill="#fff" font-size="9" font-weight="bold">Hypervisor</text>
+          <text x="72" y="136" text-anchor="middle" fill="#fee2e2" font-size="8">ESXi / Hyper-V</text>
+          <rect x="20" y="152" width="104" height="36" rx="4" fill="#0f172a" />
+          <text x="72" y="174" text-anchor="middle" fill="#fff" font-size="9" font-weight="bold">Server Hardware</text>
+
+          <!-- Type 2 -->
+          <rect x="148" y="10" width="125" height="190" rx="8" fill="#f8fafc" stroke="#cbd5e1" />
+          <text x="210" y="30" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="bold">Type 2 (Hosted)</text>
+          <rect x="158" y="42" width="48" height="42" rx="4" fill="#0284c7" />
+          <text x="182" y="66" text-anchor="middle" fill="#fff" font-size="9" font-weight="bold">VM 1</text>
+          <rect x="214" y="42" width="48" height="42" rx="4" fill="#0284c7" />
+          <text x="238" y="66" text-anchor="middle" fill="#fff" font-size="9" font-weight="bold">VM 2</text>
+          <rect x="158" y="90" width="104" height="28" rx="4" fill="#d97706" />
+          <text x="210" y="107" text-anchor="middle" fill="#fff" font-size="8" font-weight="bold">VirtualBox / Workstation</text>
+          <rect x="158" y="124" width="104" height="26" rx="4" fill="#475569" />
+          <text x="210" y="140" text-anchor="middle" fill="#fff" font-size="8" font-weight="bold">Host OS (Win/macOS)</text>
+          <rect x="158" y="156" width="104" height="32" rx="4" fill="#0f172a" />
+          <text x="210" y="176" text-anchor="middle" fill="#fff" font-size="9" font-weight="bold">PC Hardware</text>
+
+          <!-- Containers -->
+          <rect x="285" y="10" width="125" height="190" rx="8" fill="#f8fafc" stroke="#cbd5e1" />
+          <text x="347" y="30" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="bold">Containers</text>
+          <rect x="295" y="42" width="48" height="42" rx="4" fill="#15803d" />
+          <text x="319" y="66" text-anchor="middle" fill="#fff" font-size="9" font-weight="bold">App 1</text>
+          <rect x="351" y="42" width="48" height="42" rx="4" fill="#15803d" />
+          <text x="375" y="66" text-anchor="middle" fill="#fff" font-size="9" font-weight="bold">App 2</text>
+          <rect x="295" y="90" width="104" height="28" rx="4" fill="#0d9488" />
+          <text x="347" y="107" text-anchor="middle" fill="#fff" font-size="8" font-weight="bold">Container Engine</text>
+          <rect x="295" y="124" width="104" height="26" rx="4" fill="#475569" />
+          <text x="347" y="140" text-anchor="middle" fill="#fff" font-size="8" font-weight="bold">Shared Host OS Kernel</text>
+          <rect x="295" y="156" width="104" height="32" rx="4" fill="#0f172a" />
+          <text x="347" y="176" text-anchor="middle" fill="#fff" font-size="9" font-weight="bold">Hardware</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Full Notes -->
+    <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm space-y-6 text-base leading-relaxed">
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">Virtualization Requirements, VDI &amp; Security</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>Hardware Requirements:</strong> CPU hardware virtualization enabled in BIOS/UEFI (<strong>Intel VT-x</strong> or <strong>AMD-V</strong>) plus <strong>SLAT</strong> (Second Level Address Translation), ample RAM (8 GB+ recommended), and fast SSD storage.</li>
+          <li><strong>VDI &amp; Containers:</strong> <em>Virtual Desktop Infrastructure (VDI)</em> hosts desktop OS images on data center or cloud servers for remote user access. <em>Containers</em> isolate applications at the OS level by sharing the host OS kernel—making them much lighter and faster than full VMs.</li>
+          <li><strong>VM Security Risks:</strong> Protect against <em>Rogue VMs</em> (unauthorized VM creation) and <em>VM Escape</em> (malware breaking out of a guest VM to attack the hypervisor or other VMs—mitigated by patching the hypervisor).</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">Cloud Deployment Models &amp; Characteristics</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>4 Cloud Models:</strong> <em>Private Cloud</em> (single-organization, highest control/cost—banks/government), <em>Public Cloud</em> (multitenant shared resources over Internet, pay-as-you-go), <em>Hybrid Cloud</em> (combines on-prem private + public cloud), and <em>Community Cloud</em> (shared by organizations with common compliance needs, such as healthcare/education).</li>
+          <li><strong>Key Cloud Concepts:</strong> <em>Rapid Elasticity</em> (auto-scaling up/down for demand spikes like Black Friday), <em>Metered Utilization</em>, <em>Ingress/Egress</em> traffic, and <em>The Nines of Availability</em> (e.g., 99.9% = 8.76 hrs downtime/yr; 99.999% = 5.26 min downtime/yr).</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Recommended Videos -->
+    <div class="bg-slate-900 text-white rounded-2xl p-6">
+      <div class="text-red-400 text-xs font-bold uppercase tracking-wider mb-1">Recommended Study Videos</div>
+      <h3 class="text-xl font-bold mb-4">Core 1 Domain 4 Video Resources</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <a href="https://youtube.com/playlist?list=PLG49S3nxzAnnes8ZGI-OBlKEukHCX46N8&si=lXqsESrnuTj-IbcY" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">Professor Messer 220-1201</div>
+          <div class="text-base font-bold mt-1">Domain 4.0: Virtualization &amp; Cloud Playlist &rarr;</div>
+        </a>
+        <a href="https://youtube.com/playlist?list=PLc6LqxQFwub_mlYYO4r3MrRKBf-9s84Yq&si=sHZ8ISUhh3LrnFna" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">BurningIceTech 1201</div>
+          <div class="text-base font-bold mt-1">Hypervisors, Containers &amp; Cloud Models &rarr;</div>
+        </a>
+      </div>
+    </div>
+  </template>
+
+  <!-- CORE 1 - DOMAIN 5: HARDWARE & NETWORK TROUBLESHOOTING (28%) -->
+  <template id="tpl-c1-d5">
+    <div class="bg-gradient-to-r from-red-700 to-rose-700 rounded-2xl p-8 text-white shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="px-3 py-1 rounded-full text-xs font-bold bg-white/20 uppercase tracking-wider">Core 1 (220-1201) • Domain 5 of 5 • Highest Weighting</span>
+        <span class="px-3 py-1 rounded-full text-sm font-bold bg-white text-red-800">Exam Weighting: 28%</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold mt-4">5.0 Hardware &amp; Network Troubleshooting</h1>
+      <p class="text-red-100 text-lg mt-2">CompTIA 6-Step Troubleshooting Methodology (ITTPVD), POST beeps, storage/RAID failures, display/projector defects, mobile issues, printers, and network faults.</p>
+    </div>
+
+    <div class="bg-red-50 border border-red-200 rounded-2xl p-6">
+      <h2 class="text-lg font-bold text-red-950 mb-3">Covered Exam Objectives</h2>
+      <ul class="space-y-2 text-base text-red-900 list-disc pl-5">
+        <li><strong>Methodology:</strong> Best-practice 6-step troubleshooting workflow (Identify, Theory, Test, Plan, Verify, Document).</li>
+        <li><strong>5.1 &amp; 5.2</strong> Troubleshoot motherboards, RAM, CPU, power (POST beeps, swollen capacitors, CMOS CR2032), and drives/RAID (S.M.A.R.T., grinding noises, missing boot device).</li>
+        <li><strong>5.3 &amp; 5.4</strong> Troubleshoot video/projectors (burn-in, dead pixels, keystoning, no audio over DVI/VGA) and mobile devices (swollen battery, digitizer drift, overheating).</li>
+        <li><strong>5.5 &amp; 5.6</strong> Troubleshoot wired/wireless networks (port flapping, crosstalk, channels 1/6/11, VoIP jitter) and printers (jams, Print Spooler, laser defects).</li>
+      </ul>
+    </div>
+
+    <!-- Visual: 6-Step Troubleshooting Pipeline -->
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+      <span class="text-xs font-bold uppercase tracking-wider text-red-700">Mnemonic: "I Think Tech Provides Valuable Developments" — ITTPVD</span>
+      <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">CompTIA 6-Step Troubleshooting Methodology</h3>
+      <svg viewBox="0 0 770 130" class="w-full h-auto">
+        <g font-family="sans-serif" text-anchor="middle">
+          <rect x="5" y="20" width="115" height="85" rx="8" fill="#991b1b" />
+          <text x="62" y="48" fill="#fff" font-size="14" font-weight="bold">1. Identify</text>
+          <text x="62" y="66" fill="#fee2e2" font-size="9">Gather info, ask user,</text>
+          <text x="62" y="80" fill="#fee2e2" font-size="9">perform backups first</text>
+
+          <rect x="132" y="20" width="115" height="85" rx="8" fill="#b91c1c" />
+          <text x="189" y="48" fill="#fff" font-size="14" font-weight="bold">2. Theory</text>
+          <text x="189" y="66" fill="#fee2e2" font-size="9">Establish probable cause;</text>
+          <text x="189" y="80" fill="#fee2e2" font-size="9">question the obvious</text>
+
+          <rect x="259" y="20" width="115" height="85" rx="8" fill="#0369a1" />
+          <text x="316" y="48" fill="#fff" font-size="14" font-weight="bold">3. Test</text>
+          <text x="316" y="66" fill="#e0f2fe" font-size="9">Confirm theory; if false,</text>
+          <text x="316" y="80" fill="#e0f2fe" font-size="9">new theory or escalate</text>
+
+          <rect x="386" y="20" width="115" height="85" rx="8" fill="#0284c7" />
+          <text x="443" y="48" fill="#fff" font-size="14" font-weight="bold">4. Plan</text>
+          <text x="443" y="66" fill="#e0f2fe" font-size="9">Plan of action &amp;</text>
+          <text x="443" y="80" fill="#e0f2fe" font-size="9">implement solution</text>
+
+          <rect x="513" y="20" width="115" height="85" rx="8" fill="#15803d" />
+          <text x="570" y="48" fill="#fff" font-size="14" font-weight="bold">5. Verify</text>
+          <text x="570" y="66" fill="#dcfce7" font-size="9">Full functionality &amp;</text>
+          <text x="570" y="80" fill="#dcfce7" font-size="9">preventive measures</text>
+
+          <rect x="640" y="20" width="122" height="85" rx="8" fill="#0f172a" />
+          <text x="701" y="48" fill="#38bdf8" font-size="14" font-weight="bold">6. Document</text>
+          <text x="701" y="66" fill="#cbd5e1" font-size="9">Record findings,</text>
+          <text x="701" y="80" fill="#cbd5e1" font-size="9">actions &amp; outcomes</text>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Symptom -> Cause -> Fix Grid -->
+    <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm space-y-6 text-base leading-relaxed">
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">Motherboards, Power, Storage &amp; Display Troubleshooting</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>POST &amp; Motherboard Symptoms:</strong> <em>1 short beep</em> = normal POST. <em>Continuous beeps</em> = RAM/memory issue. <em>Inaccurate system clock/date</em> = failing <strong>CR2032 CMOS battery</strong>. <em>Swollen/bulging capacitors</em> or burning smell from PSU = replace hardware immediately.</li>
+          <li><strong>Drives &amp; RAID:</strong> Grinding/clicking noises or <strong>S.M.A.R.T.</strong> errors indicate imminent HDD failure. Constant disk LED activity (thrashing) indicates insufficient RAM.</li>
+          <li><strong>Displays &amp; Projectors:</strong> Dim/nearly invisible image = failed LCD backlight. Trapezoidal projector distortion = adjust <strong>Keystone</strong> correction. No audio over VGA/DVI = neither carries audio (use HDMI or DisplayPort).</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">Network &amp; Printer Troubleshooting</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>Network Faults:</strong> <em>Port flapping</em> (rapid link up/down) = bad cable, EMI, or faulty NIC. <em>Slow wired speeds</em> = duplex mismatch or crosstalk near power/fluorescent lines. <em>Poor VoIP quality</em> = high latency, jitter, or interference.</li>
+          <li><strong>Laser Printer Print Defects:</strong> Vertical/horizontal lines = scratched drum or dirty feed rollers. Faded prints = low toner or toner density setting. Loose toner speckling = clean interior with a <strong>toner vacuum</strong>. Double/ghost images = failing drum or transfer roller.</li>
+          <li><strong>Frozen or Garbled Print Queue:</strong> Stop the <strong>Print Spooler</strong> service, clear files inside <code>%SystemRoot%\System32\Spool\Printers\</code>, and restart the Print Spooler (or verify the correct PCL/PostScript driver).</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Recommended Videos -->
+    <div class="bg-slate-900 text-white rounded-2xl p-6">
+      <div class="text-red-400 text-xs font-bold uppercase tracking-wider mb-1">Recommended Study Videos</div>
+      <h3 class="text-xl font-bold mb-4">Core 1 Domain 5 Video Resources</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <a href="https://youtube.com/playlist?list=PLG49S3nxzAnnes8ZGI-OBlKEukHCX46N8&si=lXqsESrnuTj-IbcY" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">Professor Messer 220-1201</div>
+          <div class="text-base font-bold mt-1">Domain 5.0: Hardware &amp; Network Troubleshooting &rarr;</div>
+        </a>
+        <a href="https://youtube.com/playlist?list=PLc6LqxQFwub_mlYYO4r3MrRKBf-9s84Yq&si=sHZ8ISUhh3LrnFna" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">BurningIceTech 1201</div>
+          <div class="text-base font-bold mt-1">PBQ Hardware &amp; Network Scenarios &rarr;</div>
+        </a>
+      </div>
+    </div>
+  </template>
+
+  <!-- CORE 2 - DOMAIN 1: OPERATING SYSTEMS (28%) -->
+  <template id="tpl-c2-d1">
+    <div class="bg-gradient-to-r from-slate-800 to-red-800 rounded-2xl p-8 text-white shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="px-3 py-1 rounded-full text-xs font-bold bg-white/20 uppercase tracking-wider">Core 2 (220-1202) • Domain 1 of 4</span>
+        <span class="px-3 py-1 rounded-full text-sm font-bold bg-white text-red-800">Exam Weighting: 28%</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold mt-4">1.0 Operating Systems</h1>
+      <p class="text-slate-200 text-lg mt-2">Windows editions &amp; upgrade paths (TPM 2.0/UEFI), MMC tools, Windows/Linux CLI commands, MBR vs. GPT partitioning, and macOS features.</p>
+    </div>
+
+    <div class="bg-red-50 border border-red-200 rounded-2xl p-6">
+      <h2 class="text-lg font-bold text-red-950 mb-3">Covered Exam Objectives</h2>
+      <ul class="space-y-2 text-base text-red-900 list-disc pl-5">
+        <li><strong>1.1, 1.2 &amp; 1.3</strong> OS types &amp; EOL lifecycles, OS installation/boot methods (USB, PXE, image, zero-touch), MBR vs. GPT, and Windows Home/Pro/Enterprise editions.</li>
+        <li><strong>1.4 &amp; 1.5</strong> Windows MMC snap-ins (<code>devmgmt.msc</code>, <code>diskmgmt.msc</code>, <code>eventvwr.msc</code>, <code>gpedit.msc</code>, <code>certmgr.msc</code>) and CLI tools (<code>ipconfig</code>, <code>ping</code>, <code>tracert</code>, <code>nslookup</code>, <code>netstat</code>, <code>sfc</code>, <code>chkdsk</code>, <code>gpupdate</code>).</li>
+        <li><strong>1.6, 1.7, 1.10 &amp; 1.11</strong> Windows Settings, networking (UNC paths, Domain vs. Workgroup, mapped drives), app requirements (32/64-bit), and cloud productivity sync.</li>
+        <li><strong>1.8 &amp; 1.9</strong> macOS tools (<code>.dmg/.pkg/.app</code>, Time Machine, Keychain, FileVault, Spotlight, Mission Control, Continuity) and Linux CLI (<code>apt/dnf</code>, <code>chmod/chown</code>, <code>grep</code>, <code>/etc/fstab</code>, <code>/etc/shadow</code>).</li>
+      </ul>
+    </div>
+
+    <!-- Visuals: MBR vs GPT & Windows/Linux Command Matrix -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold uppercase tracking-wider text-red-700">Disk Partitioning Comparison</span>
+        <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">MBR vs. GPT Partition Styles</h3>
+        <div class="overflow-x-auto border border-gray-200 rounded-xl">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <thead class="bg-gray-50 font-bold border-b border-gray-200">
+              <tr>
+                <th class="py-2.5 px-3">Feature</th>
+                <th class="py-2.5 px-3 text-amber-700">MBR (Legacy)</th>
+                <th class="py-2.5 px-3 text-sky-700">GPT (Modern)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr><td class="py-2.5 px-3 font-semibold">Max Partition Size</td><td class="py-2.5 px-3">2 TB</td><td class="py-2.5 px-3">9.4 ZB (9.4 Billion TB)</td></tr>
+              <tr><td class="py-2.5 px-3 font-semibold">Max Partitions</td><td class="py-2.5 px-3">4 primary (or 3 + 1 extended)</td><td class="py-2.5 px-3">128 partitions per disk</td></tr>
+              <tr><td class="py-2.5 px-3 font-semibold">Firmware</td><td class="py-2.5 px-3">Legacy BIOS</td><td class="py-2.5 px-3">Requires <strong>UEFI</strong> (Windows 11)</td></tr>
+              <tr><td class="py-2.5 px-3 font-semibold">Backup Table</td><td class="py-2.5 px-3">None (single table at start)</td><td class="py-2.5 px-3">Primary at start + backup at end</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-gray-600 mt-3"><strong>Windows 11 Mandatory Requirements:</strong> 64-bit CPU, <strong>TPM 2.0</strong>, <strong>UEFI</strong> firmware, and <strong>Secure Boot</strong>. Remember: Windows <em>Home</em> cannot join an Active Directory domain or use BitLocker/Group Policy.</p>
+      </div>
+
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold uppercase tracking-wider text-red-700">Cross-Platform CLI Reference</span>
+        <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">Windows vs. Linux Essential Commands</h3>
+        <div class="overflow-x-auto border border-gray-200 rounded-xl">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <thead class="bg-gray-50 font-bold border-b border-gray-200">
+              <tr>
+                <th class="py-2 px-3">Task</th>
+                <th class="py-2 px-3 text-sky-700">Windows</th>
+                <th class="py-2 px-3 text-emerald-700">Linux (Case-Sensitive)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200 font-mono text-xs">
+              <tr><td class="py-2 px-3 font-sans font-semibold">List files</td><td class="py-2 px-3">dir</td><td class="py-2 px-3">ls</td></tr>
+              <tr><td class="py-2 px-3 font-sans font-semibold">IP Config</td><td class="py-2 px-3">ipconfig /all</td><td class="py-2 px-3">ip a / ifconfig</td></tr>
+              <tr><td class="py-2 px-3 font-sans font-semibold">Trace Route</td><td class="py-2 px-3">tracert / pathping</td><td class="py-2 px-3">traceroute</td></tr>
+              <tr><td class="py-2 px-3 font-sans font-semibold">DNS Lookup</td><td class="py-2 px-3">nslookup</td><td class="py-2 px-3">dig</td></tr>
+              <tr><td class="py-2 px-3 font-sans font-semibold">Disk Check</td><td class="py-2 px-3">chkdsk /f /r</td><td class="py-2 px-3">fsck</td></tr>
+              <tr><td class="py-2 px-3 font-sans font-semibold">Permissions</td><td class="py-2 px-3">icacls / Properties</td><td class="py-2 px-3">chmod / chown</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Full Notes -->
+    <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm space-y-6 text-base leading-relaxed">
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">Windows Tools, SSD Trim vs. Defrag &amp; Registry Hives</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>Key MMC &amp; System Utilities:</strong> <code>devmgmt.msc</code> (Device Manager), <code>diskmgmt.msc</code> (Disk Management), <code>eventvwr.msc</code> (Event Viewer), <code>resmon.exe</code> (Resource Monitor), <code>perfmon.msc</code> (Performance Monitor), <code>msinfo32.exe</code> (System Information), <code>certmgr.msc</code> (Certificate Manager), and <code>gpedit.msc</code> (Local Group Policy Editor).</li>
+          <li><strong>HDD Defrag vs. SSD TRIM:</strong> Defragmenting (<code>dfrgui.exe</code>) reorganizes HDD files contiguously, whereas SSDs run <strong>TRIM</strong>—<em>never defragment an SSD</em> as extra writes shorten its lifespan.</li>
+          <li><strong>Windows Directories &amp; Registry:</strong> <code>C:\Program Files</code> (64-bit apps), <code>C:\Program Files (x86)</code> (32-bit apps on 64-bit Windows), <code>C:\Windows\System32</code> (DLLs/drivers). Registry hives: <code>HKLM</code> (system-wide), <code>HKCU</code> (logged-in user), <code>HKCR</code> (file associations), <code>HKU</code>, and <code>HKCC</code>.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">macOS &amp; Linux Administration Highlights</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>macOS Essentials:</strong> App installers use <code>.dmg</code>, <code>.pkg</code>, or <code>.app</code> bundles (uninstall by dragging <code>.app</code> to Trash). <em>Time Machine</em> creates hourly/daily/weekly backups and deletes oldest backups when full. <em>FileVault</em> provides full-disk encryption; <em>Keychain</em> stores cached passwords; <em>Force Quit</em> shortcut is <code>Command + Option + Esc</code>.</li>
+          <li><strong>Linux Essentials:</strong> Debian/Ubuntu uses <code>apt</code> (<code>.deb</code>); Red Hat/Fedora uses <code>dnf</code> (<code>.rpm</code>). Key config files: <code>/etc/fstab</code> (auto-mounted drives at boot), <code>/etc/hosts</code> (local hostname overrides), <code>/etc/resolv.conf</code> (DNS servers), <code>/etc/passwd</code> (user info), and <code>/etc/shadow</code> (encrypted password hashes).</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Recommended Videos -->
+    <div class="bg-slate-900 text-white rounded-2xl p-6">
+      <div class="text-red-400 text-xs font-bold uppercase tracking-wider mb-1">Recommended Study Videos</div>
+      <h3 class="text-xl font-bold mb-4">Core 2 Domain 1 Video Resources</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <a href="https://youtube.com/playlist?list=PLG49S3nxzAnn7PDGQ17m5AYbDRhnW7vOb&si=GSG0QJr7-Ir3QkUt" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">Professor Messer 220-1202</div>
+          <div class="text-base font-bold mt-1">Domain 1.0: Operating Systems Playlist &rarr;</div>
+        </a>
+        <a href="https://youtube.com/playlist?list=PLc6LqxQFwub_mlYYO4r3MrRKBf-9s84Yq&si=sHZ8ISUhh3LrnFna" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">BurningIceTech 1202</div>
+          <div class="text-base font-bold mt-1">Windows Tools, Linux CLI &amp; macOS Demos &rarr;</div>
+        </a>
+      </div>
+    </div>
+  </template>
+
+  <!-- CORE 2 - DOMAIN 2: SECURITY (28%) -->
+  <template id="tpl-c2-d2">
+    <div class="bg-gradient-to-r from-slate-800 to-red-800 rounded-2xl p-8 text-white shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="px-3 py-1 rounded-full text-xs font-bold bg-white/20 uppercase tracking-wider">Core 2 (220-1202) • Domain 2 of 4</span>
+        <span class="px-3 py-1 rounded-full text-sm font-bold bg-white text-red-800">Exam Weighting: 28%</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold mt-4">2.0 Security</h1>
+      <p class="text-slate-200 text-lg mt-2">Physical &amp; logical security (MFA, Zero Trust, ACLs), Active Directory &amp; GPOs, social engineering, wireless security, malware removal, mobile hardening, and data destruction.</p>
+    </div>
+
+    <div class="bg-red-50 border border-red-200 rounded-2xl p-6">
+      <h2 class="text-lg font-bold text-red-950 mb-3">Covered Exam Objectives</h2>
+      <ul class="space-y-2 text-base text-red-900 list-disc pl-5">
+        <li><strong>2.1 &amp; 2.2</strong> Physical security (mantraps, bollards, Kensington/chassis locks) &amp; logical security (IAM, MFA factors, UAC, Active Directory, OUs, <code>gpupdate /force</code>, Defender, BitLocker vs. EFS).</li>
+        <li><strong>2.3 &amp; 2.10</strong> Wireless encryption (WPA2 AES-CCMP, WPA3 SAE) &amp; SOHO router hardening (firmware, SSID, channels 1/6/11, DMZ, port forwarding).</li>
+        <li><strong>2.4, 2.5 &amp; 2.6</strong> Social engineering (phishing, vishing, whaling, smishing, BEC, tailgating), threats (Evil Twin, DDoS, SQLi, XSS, zero-day), malware types, and <strong>10-Step SOHO Malware Removal</strong>.</li>
+        <li><strong>2.7, 2.8, 2.9 &amp; 2.11</strong> Workstation hardening, mobile device security (BYOD/COBO/COPE/CYOD, Remote vs. Enterprise Wipe), data disposal (drilling, shredding, degaussing, wiping), and browser security.</li>
+      </ul>
+    </div>
+
+    <!-- Visuals: 10-Step Malware Removal & Mobile Deployment Models -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold uppercase tracking-wider text-red-700">Mnemonic: "I Quickly Disabled, Remediated, Updated, Scanned, Re-installed, Scheduled, Restored, Educated"</span>
+        <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">10-Step SOHO Malware Removal Procedure</h3>
+        <ol class="space-y-1.5 text-xs sm:text-sm list-decimal pl-5 font-medium text-gray-800">
+          <li><strong>Investigate</strong> and verify malware symptoms.</li>
+          <li><strong>Quarantine</strong> the infected system (disconnect from network).</li>
+          <li><strong>Disable System Restore</strong> (in Windows Home so malware isn't restored).</li>
+          <li><strong>Remediate</strong> infected systems:</li>
+          <li><strong>Update</strong> anti-malware software definitions.</li>
+          <li><strong>Scan &amp; remove</strong> using Safe Mode, Task Manager, or WinPE boot media.</li>
+          <li><strong>Reimage / reinstall</strong> OS if infection persists.</li>
+          <li><strong>Schedule</strong> automated scans and run OS updates.</li>
+          <li><strong>Enable System Restore</strong> and create a clean restore point.</li>
+          <li><strong>Educate</strong> the end user on safe browsing and phishing awareness.</li>
+        </ol>
+      </div>
+
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold uppercase tracking-wider text-red-700">Enterprise Mobility &amp; Data Disposal</span>
+        <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">Mobile Deployment Models &amp; Media Destruction</h3>
+        <div class="overflow-x-auto border border-gray-200 rounded-xl mb-4">
+          <table class="w-full text-left text-xs">
+            <thead class="bg-gray-50 font-bold border-b border-gray-200">
+              <tr>
+                <th class="py-2 px-3">Model</th>
+                <th class="py-2 px-3">Ownership &amp; Control</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr><td class="py-2 px-3 font-bold text-red-700">BYOD</td><td class="py-2 px-3">Employee owns personal device; uses MDM container (highest risk).</td></tr>
+              <tr><td class="py-2 px-3 font-bold text-red-700">COBO</td><td class="py-2 px-3">Corporate Owned, Business Only — locked down by IT.</td></tr>
+              <tr><td class="py-2 px-3 font-bold text-red-700">COPE</td><td class="py-2 px-3">Corporate Owned, Personally Enabled — company owns, personal use allowed.</td></tr>
+              <tr><td class="py-2 px-3 font-bold text-red-700">CYOD</td><td class="py-2 px-3">Choose Your Own Device — user picks from IT-approved catalog.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 text-xs space-y-1">
+          <div><strong>Remote Wipe vs. Enterprise Wipe:</strong> <em>Device Wipe</em> factory-resets the entire phone; <em>Enterprise Wipe</em> deletes only corporate apps/data container.</div>
+          <div><strong>HDD/SSD Destruction:</strong> <em>Degaussing</em> uses magnetic fields (works on magnetic HDDs/tapes, <strong>not SSDs</strong>). <em>Shredding/Incinerating</em> permanently destroys both HDDs and SSDs.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Full Notes -->
+    <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm space-y-6 text-base leading-relaxed">
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">IAM, Active Directory, Encryption &amp; Browser Hardening</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>MFA Factors:</strong> Must combine <strong>two or more different</strong> categories: <em>Something you know</em> (password/PIN), <em>Something you have</em> (authenticator app, hardware token, smart card), <em>Something you are</em> (fingerprint/retina), or <em>Somewhere you are</em> (geofencing).</li>
+          <li><strong>Active Directory &amp; GPOs:</strong> Domain Controllers authenticate users and push Group Policy Objects (GPOs) to Organizational Units (OUs). Run <code>gpupdate /force</code> to refresh policies immediately and <code>gpresult /r</code> to audit applied policies.</li>
+          <li><strong>BitLocker vs. EFS:</strong> <em>BitLocker</em> provides Full Disk Encryption (FDE) using the motherboard's <strong>TPM</strong> chip (<em>BitLocker-To-Go</em> encrypts USB drives). <em>EFS (Encrypting File System)</em> encrypts individual files/folders on NTFS volumes.</li>
+          <li><strong>Browser Security &amp; Hashing:</strong> Verify downloaded installers using SHA-256 cryptographic hashes (<code>Get-FileHash</code> in PowerShell). Enable pop-up blockers, TLS/HTTPS certificate checks, and clear cache/history on shared kiosks.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">Social Engineering, Attacks &amp; Malware Types</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>Social Engineering:</strong> <em>Phishing</em> (email), <em>Spear Phishing</em> (targeted individual), <em>Whaling</em> (executives/CEOs), <em>Vishing</em> (voice calls), <em>Smishing</em> (SMS texts), <em>BEC</em> (Business Email Compromise / gift card scams), <em>Shoulder Surfing</em> (mitigate with privacy screens), <em>Tailgating</em> (mitigate with mantraps), and <em>Dumpster Diving</em> (mitigate with shredding).</li>
+          <li><strong>Network &amp; App Attacks:</strong> <em>Evil Twin</em> (rogue Wi-Fi AP mimicking legitimate SSID), <em>DoS/DDoS</em> (botnet flood), <em>Zero-Day</em> (unpatched unknown flaw), <em>SQL Injection</em> (database attack), <em>XSS</em> (malicious script targeting browser users), and <em>Supply Chain Attack</em> (compromised vendor update like SolarWinds).</li>
+          <li><strong>Malware Types:</strong> <em>Trojan</em> (disguised legitimate software), <em>Rootkit</em> (hides at OS kernel level), <em>Ransomware</em> (encrypts files for crypto ransom), <em>Spyware/Keylogger</em>, <em>Cryptominer</em> (hijacks CPU/GPU), and <em>Fileless Malware</em> (runs in memory via PowerShell/scripts).</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Recommended Videos -->
+    <div class="bg-slate-900 text-white rounded-2xl p-6">
+      <div class="text-red-400 text-xs font-bold uppercase tracking-wider mb-1">Recommended Study Videos</div>
+      <h3 class="text-xl font-bold mb-4">Core 2 Domain 2 Video Resources</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <a href="https://youtube.com/playlist?list=PLG49S3nxzAnn7PDGQ17m5AYbDRhnW7vOb&si=GSG0QJr7-Ir3QkUt" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">Professor Messer 220-1202</div>
+          <div class="text-base font-bold mt-1">Domain 2.0: Security Playlist &rarr;</div>
+        </a>
+        <a href="https://youtube.com/playlist?list=PLc6LqxQFwub_mlYYO4r3MrRKBf-9s84Yq&si=sHZ8ISUhh3LrnFna" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">BurningIceTech 1202</div>
+          <div class="text-base font-bold mt-1">Malware Removal, GPOs &amp; Wireless Security &rarr;</div>
+        </a>
+      </div>
+    </div>
+  </template>
+
+  <!-- CORE 2 - DOMAIN 3: SOFTWARE TROUBLESHOOTING (23%) -->
+  <template id="tpl-c2-d3">
+    <div class="bg-gradient-to-r from-slate-800 to-red-800 rounded-2xl p-8 text-white shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="px-3 py-1 rounded-full text-xs font-bold bg-white/20 uppercase tracking-wider">Core 2 (220-1202) • Domain 3 of 4</span>
+        <span class="px-3 py-1 rounded-full text-sm font-bold bg-white text-red-800">Exam Weighting: 23%</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold mt-4">3.0 Software Troubleshooting</h1>
+      <p class="text-slate-200 text-lg mt-2">Windows BSOD &amp; boot repair commands, corrupt user profiles, NTP time drift, mobile app/battery/connectivity bugs, and browser hijacking/certificate warnings.</p>
+    </div>
+
+    <div class="bg-red-50 border border-red-200 rounded-2xl p-6">
+      <h2 class="text-lg font-bold text-red-950 mb-3">Covered Exam Objectives</h2>
+      <ul class="space-y-2 text-base text-red-900 list-disc pl-5">
+        <li><strong>3.1</strong> Troubleshoot common Windows OS issues (BSOD, boot errors, slow profile load, USB controller resources, crashing apps/services, time drift).</li>
+        <li><strong>3.2 &amp; 3.3</strong> Troubleshoot mobile OS/app issues (app crashes, thermal throttling, failed updates, screen rotation) and mobile security issues (sideloaded APKs, rooting/jailbreaking, scareware).</li>
+        <li><strong>3.4</strong> Troubleshoot common PC security issues (fake antivirus pop-ups, invalid SSL/TLS certificates, browser redirection, hijacked <code>hosts</code> file).</li>
+      </ul>
+    </div>
+
+    <!-- Visual Reference Matrix: Symptom -> Root Cause -> Fix -->
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+      <span class="text-xs font-bold uppercase tracking-wider text-red-700">Diagnostic Decision Table</span>
+      <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">High-Yield Software &amp; Security Troubleshooting Scenarios</h3>
+      <div class="overflow-x-auto border border-gray-200 rounded-xl">
+        <table class="w-full text-left text-xs sm:text-sm">
+          <thead class="bg-gray-50 font-bold border-b border-gray-200">
+            <tr>
+              <th class="py-3 px-4">Symptom</th>
+              <th class="py-3 px-4">Likely Root Cause</th>
+              <th class="py-3 px-4">Exam Solution</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-200">
+            <tr>
+              <td class="py-2.5 px-4 font-bold text-red-700">No OS Found / Boot Error</td>
+              <td class="py-2.5 px-4">Corrupt MBR, boot sector, or BCD</td>
+              <td class="py-2.5 px-4">WinRE Command Prompt: <code>bootrec /fixmbr</code> (MBR only), <code>bootrec /fixboot</code>, <code>bootrec /rebuildbcd</code>.</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 px-4 font-bold text-red-700">Slow User Profile Load</td>
+              <td class="py-2.5 px-4">Corrupt local user profile</td>
+              <td class="py-2.5 px-4">Create new account and copy user files <strong>excluding</strong> <code>NTUSER.DAT</code>, <code>NTUSER.DAT.LOG</code>, and <code>NTUSER.INI</code>.</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 px-4 font-bold text-red-700">Browser Redirects to Wrong Site</td>
+              <td class="py-2.5 px-4">DNS poisoning or modified <code>hosts</code> file</td>
+              <td class="py-2.5 px-4">Inspect/clean <code>C:\Windows\System32\drivers\etc\hosts</code>, run <code>ipconfig /flushdns</code>, and scan for malware.</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 px-4 font-bold text-red-700">Certificate Warning (Invalid Date)</td>
+              <td class="py-2.5 px-4">System clock drift or untrusted CA</td>
+              <td class="py-2.5 px-4">Sync system clock with an <strong>NTP</strong> server ("Set time automatically") or inspect certificate in <code>certmgr.msc</code>.</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 px-4 font-bold text-red-700">Not Enough USB Controller Resources</td>
+              <td class="py-2.5 px-4">Too many devices on one USB host controller</td>
+              <td class="py-2.5 px-4">Update chipset drivers or uninstall USB host controllers in Device Manager and reboot to reinstall.</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 px-4 font-bold text-red-700">Service Fails to Start (DLL Error)</td>
+              <td class="py-2.5 px-4">Unregistered or corrupt DLL dependency</td>
+              <td class="py-2.5 px-4">Check Event Viewer, restart service, or run <code>regsvr32</code> to re-register the DLL file.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Full Notes -->
+    <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm space-y-6 text-base leading-relaxed">
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">Windows BSOD, Instability &amp; System File Repair</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>Blue Screen of Death (BSOD):</strong> Note the Stop Error code (<code>0x0...</code>), boot into Safe Mode, and perform a <strong>driver rollback</strong>, <strong>System Restore</strong>, or uninstall recently added hardware/updates.</li>
+          <li><strong>System Instability &amp; Memory/Disk Checks:</strong> Run <em>Windows Memory Diagnostics</em> to test RAM modules (test one stick at a time if errors appear). Run <code>sfc /scannow</code> to repair corrupt Windows system files and <code>chkdsk /f /r</code> to repair file system and bad disk sectors.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">Mobile OS &amp; Mobile Security Troubleshooting</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>Mobile Performance &amp; Updates:</strong> Sluggish response is often caused by <em>thermal throttling</em> (overheating), low battery, or excessive background apps. Failed OS updates usually stem from insufficient storage, low battery, or metered cellular connections (connect to Wi-Fi and charger).</li>
+          <li><strong>Mobile Security Red Flags:</strong> Sideloaded third-party <strong>APKs</strong> (Android), <strong>Rooting</strong> (Android) or <strong>Jailbreaking</strong> (iOS) bypass OS sandboxing. High data usage, rapid battery drain, excessive pop-up ads, and fake "Your iPhone/Android has 6 viruses!" scareware dialogs indicate malware/adware.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Recommended Videos -->
+    <div class="bg-slate-900 text-white rounded-2xl p-6">
+      <div class="text-red-400 text-xs font-bold uppercase tracking-wider mb-1">Recommended Study Videos</div>
+      <h3 class="text-xl font-bold mb-4">Core 2 Domain 3 Video Resources</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <a href="https://youtube.com/playlist?list=PLG49S3nxzAnn7PDGQ17m5AYbDRhnW7vOb&si=GSG0QJr7-Ir3QkUt" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">Professor Messer 220-1202</div>
+          <div class="text-base font-bold mt-1">Domain 3.0: Software Troubleshooting Playlist &rarr;</div>
+        </a>
+        <a href="https://youtube.com/playlist?list=PLc6LqxQFwub_mlYYO4r3MrRKBf-9s84Yq&si=sHZ8ISUhh3LrnFna" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">BurningIceTech 1202</div>
+          <div class="text-base font-bold mt-1">BSOD, WinRE &amp; Browser Hijack Walkthroughs &rarr;</div>
+        </a>
+      </div>
+    </div>
+  </template>
+
+  <!-- CORE 2 - DOMAIN 4: OPERATIONAL PROCEDURES (21%) -->
+  <template id="tpl-c2-d4">
+    <div class="bg-gradient-to-r from-slate-800 to-red-800 rounded-2xl p-8 text-white shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="px-3 py-1 rounded-full text-xs font-bold bg-white/20 uppercase tracking-wider">Core 2 (220-1202) • Domain 4 of 4</span>
+        <span class="px-3 py-1 rounded-full text-sm font-bold bg-white text-red-800">Exam Weighting: 21%</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold mt-4">4.0 Operational Procedures</h1>
+      <p class="text-slate-200 text-lg mt-2">SOPs, SLAs &amp; ticketing, Change Management &amp; CAB, Backup strategies (3-2-1, GFS, Full/Incremental/Differential), ESD &amp; safety, Chain of Custody, Scripting, and AI concepts.</p>
+    </div>
+
+    <div class="bg-red-50 border border-red-200 rounded-2xl p-6">
+      <h2 class="text-lg font-bold text-red-950 mb-3">Covered Exam Objectives</h2>
+      <ul class="space-y-2 text-base text-red-900 list-disc pl-5">
+        <li><strong>4.1 &amp; 4.2</strong> Documentation &amp; asset management (SOPs, SLAs, AAR incident reports, CMDB, asset tags) and Change Management (Standard/Normal/Emergency changes, CAB, sandbox, rollback plan).</li>
+        <li><strong>4.3</strong> Workstation backup &amp; recovery methods (Full, Incremental, Differential, Synthetic; 3-2-1 rule; Grandfather-Father-Son rotation).</li>
+        <li><strong>4.4 &amp; 4.5</strong> Safety procedures (ESD wrist straps/mats, CO₂ fire extinguishers, lifting with legs) and environmental controls (MSDS, humidity, surge suppressors vs. UPS).</li>
+        <li><strong>4.6, 4.7, 4.8, 4.9 &amp; 4.10</strong> Regulated data (PII, PHI, PCI DSS), AUP/EULA/NDA, Chain of Custody &amp; Order of Volatility, professionalism, remote access (RDP, SSH, VNC, RMM), scripting (<code>.bat</code>, <code>.ps1</code>, <code>.sh</code>, <code>.py</code>), and AI limitations.</li>
+      </ul>
+    </div>
+
+    <!-- Visuals: Backup Types & Order of Volatility -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold uppercase tracking-wider text-red-700">Disaster Recovery Matrix</span>
+        <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">Backup Types &amp; Rotation Rules</h3>
+        <div class="overflow-x-auto border border-gray-200 rounded-xl mb-3">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <thead class="bg-gray-50 font-bold border-b border-gray-200">
+              <tr>
+                <th class="py-2 px-3">Type</th>
+                <th class="py-2 px-3">What It Backs Up &amp; Restore Speed</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr><td class="py-2 px-3 font-bold text-red-700">Full</td><td class="py-2 px-3">All selected data every run. Slowest backup, <strong>fastest restore</strong> (1 set).</td></tr>
+              <tr><td class="py-2 px-3 font-bold text-red-700">Incremental</td><td class="py-2 px-3">Only changes since <em>last backup of any type</em>. Fastest backup; slow restore (Full + all incrementals).</td></tr>
+              <tr><td class="py-2 px-3 font-bold text-red-700">Differential</td><td class="py-2 px-3">All changes since <em>last Full backup</em>. Moderate backup; restore needs Full + latest differential.</td></tr>
+              <tr><td class="py-2 px-3 font-bold text-red-700">Synthetic</td><td class="py-2 px-3">Merges prior Full + Incrementals into a new Full backup on the backup server.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-xs space-y-1">
+          <div><strong>3-2-1 Backup Rule:</strong> <strong>3</strong> total copies of data, on <strong>2</strong> different media types, with at least <strong>1</strong> copy stored offsite.</div>
+          <div><strong>GFS Rotation:</strong> <em>Son</em> (Daily incremental), <em>Father</em> (Weekly full), <em>Grandfather</em> (Monthly full stored offsite).</div>
+        </div>
+      </div>
+
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold uppercase tracking-wider text-red-700">Incident Response &amp; Forensics</span>
+        <h3 class="text-xl font-bold text-gray-900 mt-1 mb-4">Order of Volatility (Collect Most Volatile First)</h3>
+        <svg viewBox="0 0 420 215" class="w-full h-auto">
+          <g font-family="sans-serif" text-anchor="middle">
+            <rect x="65" y="10" width="290" height="32" rx="6" fill="#991b1b" />
+            <text x="210" y="30" fill="#fff" font-size="11" font-weight="bold">1. CPU Cache &amp; Registers (Most Volatile)</text>
+
+            <rect x="65" y="48" width="290" height="32" rx="6" fill="#b91c1c" />
+            <text x="210" y="68" fill="#fff" font-size="11" font-weight="bold">2. System Memory (RAM)</text>
+
+            <rect x="65" y="86" width="290" height="32" rx="6" fill="#0369a1" />
+            <text x="210" y="106" fill="#fff" font-size="11" font-weight="bold">3. Pagefile / Swap Space &amp; Temp Files</text>
+
+            <rect x="65" y="124" width="290" height="32" rx="6" fill="#0284c7" />
+            <text x="210" y="144" fill="#fff" font-size="11" font-weight="bold">4. Mass Storage (HDDs / SSDs)</text>
+
+            <rect x="65" y="162" width="290" height="32" rx="6" fill="#0f172a" />
+            <text x="210" y="182" fill="#38bdf8" font-size="11" font-weight="bold">5. Archival Media (USB / Tape / Optical)</text>
+
+            <line x1="35" y1="15" x2="35" y2="185" stroke="#b91c1c" stroke-width="3" />
+            <polygon points="35,195 29,182 41,182" fill="#b91c1c" />
+            <text x="20" y="105" fill="#991b1b" font-size="9" font-weight="bold" transform="rotate(-90 20,105)">COLLECT IN ORDER</text>
+          </g>
+        </svg>
+        <p class="text-xs text-gray-600 mt-2"><strong>Chain of Custody:</strong> Every person who collects, transports, or accesses forensic evidence must sign and timestamp the Chain of Custody log.</p>
+      </div>
+    </div>
+
+    <!-- Full Notes -->
+    <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm space-y-6 text-base leading-relaxed">
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">Change Management, Safety &amp; Power Protection</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>Change Management:</strong> <em>Standard changes</em> (low-risk, repeatable—e.g., printer toner replacement), <em>Normal changes</em> (require risk analysis, sandbox testing, Change Advisory Board [CAB] approval, and a <strong>Rollback Plan</strong>), and <em>Emergency changes</em> (urgent security patches).</li>
+          <li><strong>ESD &amp; Safety Procedures:</strong> Unplug power and hold the power button to drain residual charge before opening a PC. Use <strong>ESD wrist straps</strong> and <strong>antistatic mats</strong> (never wear an ESD strap inside a CRT monitor or PSU). Use a <strong>Class C (CO₂)</strong> fire extinguisher for electrical fires, safety goggles/air mask for toner spills, and consult the <strong>MSDS</strong> for hazardous disposal.</li>
+          <li><strong>Power Events:</strong> <em>Surge suppressor</em> protects against voltage spikes/surges; <em>UPS (Uninterruptible Power Supply)</em> provides battery backup during brownouts/blackouts.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3">Compliance, Scripting Extensions &amp; AI Concepts</h3>
+        <ul class="space-y-2.5 list-disc pl-6">
+          <li><strong>Regulated Data &amp; Policies:</strong> <em>PII</em> (Personally Identifiable Information), <em>PHI</em> (Protected Health Information), and <em>PCI DSS</em> (credit card security). <em>AUP</em> defines acceptable tech use; <em>NDA/MNDA</em> protects confidential data.</li>
+          <li><strong>Scripting File Extensions:</strong> <code>.bat</code> (Windows batch), <code>.ps1</code> (PowerShell), <code>.vbs</code> (VBScript), <code>.sh</code> (Linux/macOS shell), <code>.js</code> (JavaScript), and <code>.py</code> (Python cross-platform). Know core concepts: <em>Variables</em> (changeable values), <em>Constants</em> (fixed values), and <em>Loops</em> (repeating actions).</li>
+          <li><strong>AI Concepts &amp; Risks:</strong> Understand <em>Private vs. Public AI models</em>, <em>Hallucinations</em> (fabricated outputs), <em>Training Data Bias</em>, plagiarism policies, and never entering PII/sensitive corporate data into public AI tools.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Recommended Videos -->
+    <div class="bg-slate-900 text-white rounded-2xl p-6">
+      <div class="text-red-400 text-xs font-bold uppercase tracking-wider mb-1">Recommended Study Videos</div>
+      <h3 class="text-xl font-bold mb-4">Core 2 Domain 4 Video Resources</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <a href="https://youtube.com/playlist?list=PLG49S3nxzAnn7PDGQ17m5AYbDRhnW7vOb&si=GSG0QJr7-Ir3QkUt" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">Professor Messer 220-1202</div>
+          <div class="text-base font-bold mt-1">Domain 4.0: Operational Procedures Playlist &rarr;</div>
+        </a>
+        <a href="https://youtube.com/playlist?list=PLc6LqxQFwub_mlYYO4r3MrRKBf-9s84Yq&si=sHZ8ISUhh3LrnFna" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/10 hover:bg-white/20 transition-colors">
+          <div class="text-xs text-red-300 font-semibold">BurningIceTech 1202</div>
+          <div class="text-base font-bold mt-1">Change Management, Backups &amp; Scripting &rarr;</div>
+        </a>
+      </div>
+    </div>
+  </template>
+
+  <!-- Script to open each CompTIA A+ domain's full study guide in a brand-new browser tab -->
+  <script>
+    const comptiaDomains = {
+      'c1-d1': { label: 'Core 1: 1.0 Mobile (13%)', title: 'Core 1 - 1.0 Mobile Devices (13%) | CompTIA A+ Notes' },
+      'c1-d2': { label: 'Core 1: 2.0 Network (23%)', title: 'Core 1 - 2.0 Networking (23%) | CompTIA A+ Notes' },
+      'c1-d3': { label: 'Core 1: 3.0 Hardware (25%)', title: 'Core 1 - 3.0 Hardware (25%) | CompTIA A+ Notes' },
+      'c1-d4': { label: 'Core 1: 4.0 Cloud (11%)', title: 'Core 1 - 4.0 Virtualization & Cloud (11%) | CompTIA A+ Notes' },
+      'c1-d5': { label: 'Core 1: 5.0 Troubleshoot (28%)', title: 'Core 1 - 5.0 Hardware & Network Troubleshooting (28%) | CompTIA A+ Notes' },
+      'c2-d1': { label: 'Core 2: 1.0 OS (28%)', title: 'Core 2 - 1.0 Operating Systems (28%) | CompTIA A+ Notes' },
+      'c2-d2': { label: 'Core 2: 2.0 Security (28%)', title: 'Core 2 - 2.0 Security (28%) | CompTIA A+ Notes' },
+      'c2-d3': { label: 'Core 2: 3.0 SW Troubleshoot (23%)', title: 'Core 2 - 3.0 Software Troubleshooting (23%) | CompTIA A+ Notes' },
+      'c2-d4': { label: 'Core 2: 4.0 Operations (21%)', title: 'Core 2 - 4.0 Operational Procedures (21%) | CompTIA A+ Notes' }
+    };
+
+    function openCompTIADomainTab(domainId) {
+      const template = document.getElementById('tpl-' + domainId);
+      if (!template) return;
+
+      const meta = comptiaDomains[domainId];
+      const pageTitle = meta ? meta.title : 'CompTIA A+ Study Guide';
+      const contentHtml = template.innerHTML;
+
+      const navButtons = Object.keys(comptiaDomains).map((id) => {
+        const isCurrent = id === domainId;
+        const shortLabel = comptiaDomains[id].label;
+        return `<button onclick="window.opener && window.opener.openCompTIADomainTab ? window.opener.openCompTIADomainTab('${id}') : null"
+          class="px-2.5 py-1 rounded-md text-xs font-semibold transition-colors ${
+            isCurrent
+              ? 'bg-red-600 text-white'
+              : 'bg-gray-100 text-gray-700 hover:bg-red-100 hover:text-red-700'
+          }">${shortLabel}</button>`;
+      }).join('');
+
+      const fullPageHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${pageTitle}</title>
+  <script src="https://cdn.tailwindcss.com"><\/script>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800 flex flex-col min-h-screen">
+  <header class="bg-white border-b border-gray-200 sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <button onclick="window.close()" class="inline-flex items-center gap-1.5 text-sm font-semibold text-red-600 hover:text-red-800">
+          &larr; Close Tab
+        </button>
+        <span class="text-gray-300">|</span>
+        <span class="text-sm font-bold text-gray-900">CompTIA A+ (220-1201 &amp; 220-1202) Study Notes</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-1.5">
+        ${navButtons}
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-grow py-10 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-5xl mx-auto space-y-8">
+      ${contentHtml}
+    </div>
+  </main>
+
+  <footer class="bg-white border-t border-gray-200 py-6 text-center text-sm text-gray-500">
+    &copy; 2026 Charisma. All rights reserved.
+  </footer>
+</body>
+</html>`;
+
+      const newWin = window.open('', '_blank');
+      if (newWin) {
+        newWin.document.open();
+        newWin.document.write(fullPageHtml);
+        newWin.document.close();
+      }
+    }
+  </script>
 
 </body>
 </html>
