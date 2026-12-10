@@ -25,8 +25,8 @@
   </header>
 
   <!-- Page Header -->
-  <section class="bg-white border-b border-gray-200 py-12 px-4 sm:px-6 lg:px-8 text-center">
-    <div class="max-w-3xl mx-auto">
+  <section class="bg-white border-b border-gray-200 pt-10 pb-0 px-4 sm:px-6 lg:px-8 text-center">
+    <div class="max-w-3xl mx-auto pb-8">
       <div class="inline-flex items-center justify-center p-3 bg-sky-100 text-sky-600 rounded-xl mb-4">
         <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 00-.1-9.999 5.002 5.002 0 00-9.78 2.096A4.001 4.001 0 003 15z" />
@@ -36,595 +36,502 @@
         Salesforce Administrator Certification
       </h1>
       <p class="mt-3 text-lg text-gray-600">
-        Explore domain objective breakdowns, weighting percentages, exam specifications, and curated study resources.
+        Explore exam specifications, interactive domain study guides, visual diagrams, and curated Trailhead modules.
       </p>
+    </div>
+
+    <!-- Primary Page Tabs -->
+    <div class="max-w-5xl mx-auto flex justify-center sm:justify-start border-t border-gray-100">
+      <nav class="flex space-x-6 sm:space-x-8 -mb-px" aria-label="Page Sections">
+        <button
+          id="tab-btn-overview"
+          onclick="switchPageTab('overview')"
+          class="py-4 px-2 border-b-2 border-sky-600 text-sky-600 font-semibold text-sm flex items-center gap-2 transition-colors focus:outline-none">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          Exam Overview & Resources
+        </button>
+        <button
+          id="tab-btn-objectives"
+          onclick="switchPageTab('objectives')"
+          class="py-4 px-2 border-b-2 border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 font-medium text-sm flex items-center gap-2 transition-colors focus:outline-none">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+          Exam Objectives & Deep-Dive Notes
+          <span class="ml-1 px-2 py-0.5 text-xs rounded-full bg-sky-100 text-sky-700 font-bold">8 Domains</span>
+        </button>
+      </nav>
     </div>
   </section>
 
   <!-- Main Content -->
-  <main class="flex-grow py-12 px-4 sm:px-6 lg:px-8">
-    <div class="max-w-5xl mx-auto space-y-12">
+  <main class="flex-grow py-10 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-5xl mx-auto">
 
-      <!-- SECTION 1: Exam Details & Specifications -->
-      <div>
-        <h2 class="text-xl font-bold text-gray-900 mb-6 flex items-center gap-2">
-          <span class="w-2.5 h-2.5 bg-sky-600 rounded-full"></span>
-          Exam Details & Specifications
-        </h2>
+      <!-- ========================================================= -->
+      <!-- TAB 1: EXAM OVERVIEW & RESOURCES                          -->
+      <!-- ========================================================= -->
+      <div id="panel-overview" class="space-y-12">
 
-        <div class="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
-          <div class="overflow-x-auto">
-            <table class="w-full text-left text-sm">
-              <thead class="bg-gray-50 border-b border-gray-200 text-xs font-semibold text-gray-500 uppercase tracking-wider">
-                <tr>
-                  <th scope="col" class="py-3.5 px-6">Specification</th>
-                  <th scope="col" class="py-3.5 px-6 text-sky-600 font-bold">Salesforce Administrator Exam Details</th>
-                </tr>
-              </thead>
-              <tbody class="divide-y divide-gray-200">
-                <tr>
-                  <td class="py-4 px-6 font-medium text-gray-900 bg-gray-50/50">Number of Questions</td>
-                  <td class="py-4 px-6 text-gray-600">60 multiple-choice/multiple-select questions and up to 5 unscored questions</td>
-                </tr>
-                <tr>
-                  <td class="py-4 px-6 font-medium text-gray-900 bg-gray-50/50">Time Allotted</td>
-                  <td class="py-4 px-6 text-gray-600">105 minutes</td>
-                </tr>
-                <tr>
-                  <td class="py-4 px-6 font-medium text-gray-900 bg-gray-50/50">Passing Score</td>
-                  <td class="py-4 px-6 font-semibold text-gray-900">
-                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">
-                      68%
-                    </span>
-                    <span class="text-xs text-gray-500 ml-1">(English version)</span>
-                  </td>
-                </tr>
-                <tr>
-                  <td class="py-4 px-6 font-medium text-gray-900 bg-gray-50/50">Exam Version Alignment</td>
-                  <td class="py-4 px-6 text-gray-600">Summer ’25</td>
-                </tr>
-                <tr>
-                  <td class="py-4 px-6 font-medium text-gray-900 bg-gray-50/50">Registration Fee</td>
-                  <td class="py-4 px-6 text-gray-600">US$200, plus applicable taxes as required per local law</td>
-                </tr>
-                <tr>
-                  <td class="py-4 px-6 font-medium text-gray-900 bg-gray-50/50">Retake Fee</td>
-                  <td class="py-4 px-6 text-gray-600">US$100, plus applicable taxes as required per local law</td>
-                </tr>
-                <tr>
-                  <td class="py-4 px-6 font-medium text-gray-900 bg-gray-50/50">Prerequisites</td>
-                  <td class="py-4 px-6 text-gray-600 font-semibold">None</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-
-      <!-- SECTION 2: Exam Objectives Breakdown -->
-      <div>
-        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-6">
-          <h2 class="text-xl font-bold text-gray-900 flex items-center gap-2">
+        <!-- SECTION 1: Exam Details & Specifications -->
+        <div>
+          <h2 class="text-xl font-bold text-gray-900 mb-6 flex items-center gap-2">
             <span class="w-2.5 h-2.5 bg-sky-600 rounded-full"></span>
-            Exam Objectives, Weightings & Study Notes
+            Exam Details & Specifications
           </h2>
-          <p class="text-xs text-gray-500">Click <strong>View Study Notes</strong> on any domain to expand detailed exam concepts & tips.</p>
+
+          <div class="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-gray-50 border-b border-gray-200 text-xs font-semibold text-gray-500 uppercase tracking-wider">
+                  <tr>
+                    <th scope="col" class="py-3.5 px-6">Specification</th>
+                    <th scope="col" class="py-3.5 px-6 text-sky-600 font-bold">Salesforce Administrator Exam Details</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-200">
+                  <tr>
+                    <td class="py-4 px-6 font-medium text-gray-900 bg-gray-50/50">Number of Questions</td>
+                    <td class="py-4 px-6 text-gray-600">60 multiple-choice/multiple-select questions and up to 5 unscored questions</td>
+                  </tr>
+                  <tr>
+                    <td class="py-4 px-6 font-medium text-gray-900 bg-gray-50/50">Time Allotted</td>
+                    <td class="py-4 px-6 text-gray-600">105 minutes</td>
+                  </tr>
+                  <tr>
+                    <td class="py-4 px-6 font-medium text-gray-900 bg-gray-50/50">Passing Score</td>
+                    <td class="py-4 px-6 font-semibold text-gray-900">
+                      <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">
+                        68%
+                      </span>
+                      <span class="text-xs text-gray-500 ml-1">(English version)</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="py-4 px-6 font-medium text-gray-900 bg-gray-50/50">Exam Version Alignment</td>
+                    <td class="py-4 px-6 text-gray-600">Summer ’25</td>
+                  </tr>
+                  <tr>
+                    <td class="py-4 px-6 font-medium text-gray-900 bg-gray-50/50">Registration Fee</td>
+                    <td class="py-4 px-6 text-gray-600">US$200, plus applicable taxes as required per local law</td>
+                  </tr>
+                  <tr>
+                    <td class="py-4 px-6 font-medium text-gray-900 bg-gray-50/50">Retake Fee</td>
+                    <td class="py-4 px-6 text-gray-600">US$100, plus applicable taxes as required per local law</td>
+                  </tr>
+                  <tr>
+                    <td class="py-4 px-6 font-medium text-gray-900 bg-gray-50/50">Prerequisites</td>
+                    <td class="py-4 px-6 text-gray-600 font-semibold">None</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
-
-          <!-- Objective 1 -->
-          <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between">
+        <!-- Quick Domain Weighting Overview Banner -->
+        <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
             <div>
-              <div class="flex items-center justify-between border-b border-gray-100 pb-3 mb-4">
-                <h3 class="text-lg font-bold text-gray-900">1. Configuration and Setup</h3>
-                <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-sky-100 text-sky-800 whitespace-nowrap">15% (~9 Qs)</span>
-              </div>
-              <ul class="space-y-2.5 text-xs text-gray-600">
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Company settings (fiscal year, business hours, currencies, default settings).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Declarative UI configuration (UI/UX, app menu, list views, global actions, App Builder).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>User maintenance (locales, working hours, license types, inactive users, feature licenses).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Organization Security Controls (identity verification, audit trail, login hours, session settings).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Salesforce Sharing Model (teams, OWD, role hierarchy, public groups, sharing rules).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Custom profiles, permission sets, permission set groups, and muting.</li>
-              </ul>
-
-              <details class="mt-5 pt-4 border-t border-gray-100 group">
-                <summary class="cursor-pointer text-xs font-semibold text-sky-600 hover:text-sky-700 flex items-center justify-between select-none list-none">
-                  <span>View Study Notes & Exam Tips</span>
-                  <svg class="w-4 h-4 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                  </svg>
-                </summary>
-                <div class="mt-4 space-y-3 text-xs text-gray-700 bg-slate-50 p-4 rounded-lg border border-slate-200/75">
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Company Settings & Currencies</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Company Information:</strong> Tracks Salesforce/feature licenses, storage used (data vs. file storage), org name, default language, default locale (controls name, date/time, address, and number formats), and default time zone. Users can override language, locale, and time zone in their personal settings.</li>
-                      <li><strong>Fiscal Year:</strong> <em>Standard</em> follows the Gregorian calendar and starts on the 1st of any month. <em>Custom</em> allows non-1st start dates and 13-week quarters (e.g., 4-4-5); <strong>cannot be deactivated</strong> once enabled.</li>
-                      <li><strong>Currencies:</strong> Activating Multiple Currencies cannot be disabled. Set the corporate currency, define active currencies, and set exchange rates. <em>Advanced Currency Management (ACM)</em> enables dated exchange rates.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Declarative UI Configuration</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Lightning App Builder:</strong> Builds <em>App Pages</em>, <em>Home Pages</em>, and <em>Record Pages</em>. Supports <strong>Conditional Component Visibility</strong> (show/hide components by Record Field, Device, or User criteria), tabs, and embedded Screen Flows.</li>
-                      <li><strong>App Menu vs. App Manager:</strong> <em>App Menu</em> sets the default order and App Launcher visibility for new users. <em>App Manager</em> assigns apps to profiles and sets app logos/header colors.</li>
-                      <li><strong>List Views & Kanban:</strong> Inline editing requires both <em>Inline Editing</em> and <em>Enhanced Lists</em> enabled. <em>Kanban</em> provides a drag-and-drop board view grouped by picklist/stage. <em>List Email</em> sends mass personalized emails using merge fields.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">User Setup: Freezing vs. Deactivating</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Usernames:</strong> Must be globally unique across all production orgs and formatted like an email address.</li>
-                      <li><strong>Freezing:</strong> Blocks login immediately, keeps license consumed, zero side effects on automations/rules. Best for urgent security holds or when a user is a default Lead/Case owner or referenced in hierarchy fields.</li>
-                      <li><strong>Deactivating:</strong> Users cannot be deleted—only deactivated. Frees up the license for reassignment, but can break automation logic. <strong>Cannot deactivate</strong> a user if they are a Dashboard Running User or part of a workflow email alert.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Security Controls & Auditing</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Access Controls:</strong> <em>Login Hours</em> (configured on Profiles, enforced in org time zone) and <em>IP Restrictions</em> (global Trusted IP Ranges vs. Profile Login IP Ranges).</li>
-                      <li><strong>Session Settings:</strong> Timeout defaults to 2 hours (range: 15 min to 24 hrs). New User Welcome Email link expiration options: 1, 7 (default), or 180 days.</li>
-                      <li><strong>Setup Audit Trail:</strong> Displays the last 20 setup changes in UI and allows downloading the last 6 months as CSV—first place to check when settings or automations break unexpectedly.</li>
-                      <li><strong>Login Access:</strong> Enable <em>Administrators Can Log in as Any User</em> in Login Access Policies to troubleshoot user-specific errors directly.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Sharing Model & Profiles/Permissions (POP & CRED)</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Record-Level Access Funnel:</strong> <em>OWDs</em> (baseline for non-owned records; "Private" restricts to owner) &rarr; <em>Role Hierarchy</em> (opens access vertically to managers) &rarr; <em>Sharing Rules</em> (opens access laterally via Owner or Criteria rules) &rarr; <em>Manual Sharing & Account Teams</em>.</li>
-                      <li><strong>Profiles vs. Permission Sets:</strong> Every user has <strong>1 Profile</strong> (baseline CRED, FLS, Page Layout assignments, Login Hours/IPs). <strong>Permission Sets</strong> grant additive exceptions; <strong>Permission Set Groups</strong> bundle multiple sets; <strong>Muting Permission Sets</strong> silence specific permissions inside a group.</li>
-                    </ul>
-                  </div>
-                </div>
-              </details>
+              <h2 class="text-lg font-bold text-gray-900">Exam Domain Weightings at a Glance</h2>
+              <p class="text-sm text-gray-600">Click any domain below to open its full study guide, diagrams, and Trailhead links.</p>
             </div>
+            <button onclick="switchPageTab('objectives')" class="inline-flex items-center justify-center px-4 py-2 rounded-lg text-sm font-semibold text-white bg-sky-600 hover:bg-sky-700 transition-colors shrink-0">
+              Open Full Study Guide &rarr;
+            </button>
           </div>
-
-          <!-- Objective 2 -->
-          <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between border-b border-gray-100 pb-3 mb-4">
-                <h3 class="text-lg font-bold text-gray-900">2. Object Manager & Lightning App Builder</h3>
-                <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-sky-100 text-sky-800 whitespace-nowrap">15% (~9 Qs)</span>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            <button onclick="openObjectiveFromOverview('obj-1')" class="text-left p-3.5 rounded-lg border border-gray-200 hover:border-sky-400 hover:bg-sky-50/40 transition-all">
+              <div class="flex items-center justify-between text-xs font-bold text-sky-700 mb-1">
+                <span>Domain 1</span>
+                <span>15% (~9 Qs)</span>
               </div>
-              <ul class="space-y-2.5 text-xs text-gray-600">
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Standard object architecture & relationship models (master-detail, lookup, junction, record types, Schema Builder).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Creating, deleting, and customizing fields & page layouts (roll-up summaries, cross-object formulas, picklists).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Page layouts, visibility on Lightning page layouts, record types, and quick/global actions.</li>
-              </ul>
-
-              <details class="mt-5 pt-4 border-t border-gray-100 group">
-                <summary class="cursor-pointer text-xs font-semibold text-sky-600 hover:text-sky-700 flex items-center justify-between select-none list-none">
-                  <span>View Study Notes & Exam Tips</span>
-                  <svg class="w-4 h-4 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                  </svg>
-                </summary>
-                <div class="mt-4 space-y-3 text-xs text-gray-700 bg-slate-50 p-4 rounded-lg border border-slate-200/75">
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Relationships & Schema Builder</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Master-Detail:</strong> Tightly coupled. Detail record inherits Owner and Security from Master, field is required on layout, and deleting Master cascade-deletes Detail records. Enables Roll-Up Summary fields.</li>
-                      <li><strong>Lookup:</strong> Loosely coupled. Independent owner and security, optional on layout, and deleting Parent leaves Child intact.</li>
-                      <li><strong>Junction Object:</strong> Custom object with <strong>two Master-Detail relationships</strong> to model a many-to-many relationship (e.g., <em>Enrollment</em> connecting <em>Student</em> and <em>Course</em>).</li>
-                      <li><strong>Schema Builder:</strong> Visual drag-and-drop data modeler. <em>Exam Tip:</em> Fields created in Schema Builder do <strong>not</strong> prompt for FLS or Page Layout assignment—FLS defaults to hidden for custom profiles and must be configured afterward.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Record Types & Field Deletion Implications</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Record Types:</strong> Control different Page Layouts, Business Processes, and filtered Picklist values for the same object based on user profile.</li>
-                      <li><strong>Deleting Fields:</strong> Standard fields cannot be deleted. Custom fields go to the Recycle Bin for <strong>15 days</strong> (soft-deleted) before permanent erasure.</li>
-                      <li><strong>Deletion Constraints:</strong> You cannot delete a field referenced by a <strong>Roll-Up Summary</strong> or <strong>Cross-Object Formula</strong> until the reference is removed. Deleting a <em>Controlling Picklist</em> causes dependent picklists to revert to standard picklists showing all values.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Lightning Record Pages, Dynamic Forms & Actions</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Dynamic Forms & Actions:</strong> Place individual fields/sections directly onto a Lightning Record Page and show/hide fields or action buttons using conditional filter criteria (reduces the need for multiple page layouts).</li>
-                      <li><strong>Page Activation Hierarchy:</strong> <em>App, Record Type, and Profile</em> overrides <em>App Default</em>, which overrides <em>Org Default</em>.</li>
-                      <li><strong>Global vs. Object-Specific Actions:</strong> <em>Global Actions</em> (+ icon in header) are accessible from any page and create standalone records. <em>Object-Specific Actions</em> live on a specific record page and automatically associate newly created records with that parent record.</li>
-                    </ul>
-                  </div>
-                </div>
-              </details>
-            </div>
-          </div>
-
-          <!-- Objective 3 -->
-          <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between border-b border-gray-100 pb-3 mb-4">
-                <h3 class="text-lg font-bold text-gray-900">3. Sales and Marketing Applications</h3>
-                <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-sky-100 text-sky-800 whitespace-nowrap">10% (~6 Qs)</span>
+              <div class="text-sm font-semibold text-gray-900">Configuration & Setup</div>
+            </button>
+            <button onclick="openObjectiveFromOverview('obj-2')" class="text-left p-3.5 rounded-lg border border-gray-200 hover:border-sky-400 hover:bg-sky-50/40 transition-all">
+              <div class="flex items-center justify-between text-xs font-bold text-sky-700 mb-1">
+                <span>Domain 2</span>
+                <span>15% (~9 Qs)</span>
               </div>
-              <ul class="space-y-2.5 text-xs text-gray-600">
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Sales process capabilities & implications (leads, opportunities, path).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Sales productivity tools (Einstein for Sales, opportunity scoring, forecasting, territory management).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Lead automation tools & campaign management (lead conversion, assignment rules, campaigns).</li>
-              </ul>
-
-              <details class="mt-5 pt-4 border-t border-gray-100 group">
-                <summary class="cursor-pointer text-xs font-semibold text-sky-600 hover:text-sky-700 flex items-center justify-between select-none list-none">
-                  <span>View Study Notes & Exam Tips</span>
-                  <svg class="w-4 h-4 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                  </svg>
-                </summary>
-                <div class="mt-4 space-y-3 text-xs text-gray-700 bg-slate-50 p-4 rounded-lg border border-slate-200/75">
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Sales Process, Path & Products/Price Books</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Path:</strong> Visually guides users through picklist stages on Leads, Opportunities, Quotes, Contracts, or custom objects using <em>Key Fields</em> and <em>Guidance for Success</em>. Must be added to the record page in Lightning App Builder.</li>
-                      <li><strong>Products & Price Books:</strong> An org has <strong>one Standard Price Book</strong> (master list of active products and default prices) and can have <strong>multiple Custom Price Books</strong> for special segments (e.g., region, volume discounts, promotions).</li>
-                      <li><strong>Opportunity Kanban:</strong> Lets sales reps quickly drag and drop opportunities across stages. Converted Leads and Closed Lost Opportunities do not display in Kanban view.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Einstein Sales Productivity</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Einstein Lead Scoring:</strong> Uses ML on historical conversion data to assign a 1–99 score indicating likelihood to convert.</li>
-                      <li><strong>Einstein Opportunity Scoring & Insights:</strong> Scores open deals (1–99) with <em>Top Positives</em> and <em>Top Negatives</em>, and predicts likelihood to close.</li>
-                      <li><strong>Einstein Activity Capture:</strong> Automatically syncs emails, calendar events, and contacts between Gmail/Outlook 365 and Salesforce records.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Lead Automation & Campaign Management</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Lead Conversion:</strong> Converts a Lead into an <strong>Account</strong>, <strong>Contact</strong>, and optionally an <strong>Opportunity</strong> (admins can hide the Opportunity section on the convert window). Custom lead fields can be mapped to Account, Contact, and Opportunity fields.</li>
-                      <li><strong>Web-to-Lead & Auto-Response:</strong> Captures website form inquiries into Leads; supports <strong>reCAPTCHA</strong> to prevent spam. Setup flow: create Assignment Rule &rarr; map custom fields &rarr; create Auto-Response Rule (sends targeted emails based on lead attributes).</li>
-                      <li><strong>Campaign Members:</strong> Can be created from <strong>Leads</strong>, <strong>Contacts</strong>, and <strong>Accounts</strong>. The Data Import Wizard can add/update Campaign Members directly from a Campaign record.</li>
-                    </ul>
-                  </div>
-                </div>
-              </details>
-            </div>
-          </div>
-
-          <!-- Objective 4 -->
-          <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between border-b border-gray-100 pb-3 mb-4">
-                <h3 class="text-lg font-bold text-gray-900">4. Service and Support Applications</h3>
-                <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-sky-100 text-sky-800 whitespace-nowrap">10% (~6 Qs)</span>
+              <div class="text-sm font-semibold text-gray-900">Object Manager & App Builder</div>
+            </button>
+            <button onclick="openObjectiveFromOverview('obj-3')" class="text-left p-3.5 rounded-lg border border-gray-200 hover:border-sky-400 hover:bg-sky-50/40 transition-all">
+              <div class="flex items-center justify-between text-xs font-bold text-sky-700 mb-1">
+                <span>Domain 3</span>
+                <span>10% (~6 Qs)</span>
               </div>
-              <ul class="space-y-2.5 text-xs text-gray-600">
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Case management capabilities (case creation, assignment rules, queues).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Case automation tools (support processes, auto-response rules, escalation rules, Einstein for Service).</li>
-              </ul>
-
-              <details class="mt-5 pt-4 border-t border-gray-100 group">
-                <summary class="cursor-pointer text-xs font-semibold text-sky-600 hover:text-sky-700 flex items-center justify-between select-none list-none">
-                  <span>View Study Notes & Exam Tips</span>
-                  <svg class="w-4 h-4 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                  </svg>
-                </summary>
-                <div class="mt-4 space-y-3 text-xs text-gray-700 bg-slate-50 p-4 rounded-lg border border-slate-200/75">
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Case Management, Queues & Assignment Rules</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Cases & Contact Roles:</strong> Deleting a Case deletes all related events, tasks, case comments, and files. <em>Case Contact Roles</em> track multiple stakeholders (e.g., Technical vs. Business contact) on a single case.</li>
-                      <li><strong>Queues:</strong> Temporarily hold Cases, Leads, or custom objects for team distribution; automatically generate a corresponding Queue List View.</li>
-                      <li><strong>Case Assignment Rules:</strong> Evaluated sequentially from top to bottom—Salesforce stops at the <strong>first matching rule entry</strong>. If no criteria match, the case goes to the Default Case Owner. Only <strong>one active rule</strong> is allowed at a time.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Case Automation, Escalation & SLAs</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Support Processes:</strong> Control available <em>Case Status</em> picklist values and are linked to Case Record Types.</li>
-                      <li><strong>Case Auto-Response Rules:</strong> Send immediate, criteria-based confirmation emails when cases arrive via <em>Web-to-Case</em>, <em>Email-to-Case</em>, or <em>Customer Portal</em>. Only one active rule allowed.</li>
-                      <li><strong>Case Escalation Rules:</strong> Trigger based on case age (measured from creation or last modification, honoring or ignoring Business Hours). Actions: <strong>reassign to a User/Queue</strong>, <strong>send Email Alert</strong>, and <strong>create/assign a Task</strong>.</li>
-                      <li><strong>Entitlements & Milestones:</strong> <em>Entitlements</em> define the support tier/SLA a customer is eligible for (e.g., Gold 24/7 vs. Bronze business hours); <em>Milestones</em> track mandatory time-bound steps (First Response, Resolution Time).</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Agent Productivity & Einstein for Service</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Einstein Work Summaries:</strong> Drafts case issue, resolution, and wrap-up summaries automatically so agents can close cases faster.</li>
-                      <li><strong>Einstein Reply Recommendations:</strong> Analyzes past chat transcripts to suggest real-time responses for agents during live chats.</li>
-                      <li><strong>Macros & Bulk Macros:</strong> One-click automation for repetitive agent tasks (updating fields, sending emails); <em>Bulk Macros</em> (lightning icon) run across multiple selected records simultaneously.</li>
-                      <li><strong>Omni-Channel Flow:</strong> Intelligently routes incoming cases, chats, and messages to the most qualified available agent based on skills, language, work size, and agent capacity.</li>
-                    </ul>
-                  </div>
-                </div>
-              </details>
-            </div>
-          </div>
-
-          <!-- Objective 5 -->
-          <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between border-b border-gray-100 pb-3 mb-4">
-                <h3 class="text-lg font-bold text-gray-900">5. Productivity and Collaboration</h3>
-                <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-sky-100 text-sky-800 whitespace-nowrap">10% (~6 Qs)</span>
+              <div class="text-sm font-semibold text-gray-900">Sales & Marketing Apps</div>
+            </button>
+            <button onclick="openObjectiveFromOverview('obj-4')" class="text-left p-3.5 rounded-lg border border-gray-200 hover:border-sky-400 hover:bg-sky-50/40 transition-all">
+              <div class="flex items-center justify-between text-xs font-bold text-sky-700 mb-1">
+                <span>Domain 4</span>
+                <span>10% (~6 Qs)</span>
               </div>
-              <ul class="space-y-2.5 text-xs text-gray-600">
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Activity management capabilities (tasks, events).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Chatter features (groups, accessibility to groups, internal/external users).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Salesforce Mobile App features (Lightning pages, mobile menu, visibility, branding).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>AppExchange use cases (managed vs. unmanaged packages, app deployment).</li>
-              </ul>
-
-              <details class="mt-5 pt-4 border-t border-gray-100 group">
-                <summary class="cursor-pointer text-xs font-semibold text-sky-600 hover:text-sky-700 flex items-center justify-between select-none list-none">
-                  <span>View Study Notes & Exam Tips</span>
-                  <svg class="w-4 h-4 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                  </svg>
-                </summary>
-                <div class="mt-4 space-y-3 text-xs text-gray-700 bg-slate-50 p-4 rounded-lg border border-slate-200/75">
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Activity Management (Tasks & Events)</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>WhoId (Name):</strong> Polymorphic lookup linking an activity to a person—<strong>only Leads or Contacts</strong>.</li>
-                      <li><strong>WhatId (Related To):</strong> Polymorphic lookup linking an activity to a non-human record (Accounts, Opportunities, Cases, Campaigns, Custom Objects). <em>Exam Tip:</em> Cannot link a WhatId to a User, Lead, or another Activity; when WhoId is a Lead, WhatId is disabled.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Chatter Groups & Licenses</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Group Types:</strong> <em>Public</em> (open to all internal users), <em>Private</em> (visible in search, requires approval to join), <em>Unlisted</em> (completely hidden, invite-only; must be enabled in Chatter Settings), and <em>Broadcast</em> (only owners/managers can post; members can comment).</li>
-                      <li><strong>Licenses & Tracking:</strong> <em>Chatter Free</em> grants internal users Chatter access without CRM object licenses; <em>Chatter External</em> lets outside customers/vendors join specific groups. <em>Feed Tracking</em> auto-posts to a record's feed when tracked fields change.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Salesforce Mobile App</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Mobile Optimization:</strong> Assign separate Lightning Record Pages for Phone vs. Desktop, filter heavy components out using <em>Component Visibility (Device = Phone)</em>, and add a <strong>Launchpad</strong> component (up to 20 touch-friendly buttons) to mobile Home pages.</li>
-                      <li><strong>Navigation & Branding:</strong> The first item in the <em>Mobile Only</em> navigation menu (Setup &rarr; Salesforce Navigation) is the default landing page. Basic branding (loading color/logo) is free; <strong>Mobile Publisher</strong> (paid add-on) white-labels the app for Apple App Store / Google Play.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">AppExchange & AgentExchange</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Managed vs. Unmanaged Packages:</strong> <em>Managed</em> packages are IP-protected, upgradeable by the ISV publisher, use unique namespaces, and require passing a strict <strong>Salesforce Security Review</strong>. <em>Unmanaged</em> packages are open, editable templates that cannot be upgraded by the publisher.</li>
-                      <li><strong>AgentExchange & Flow Actions:</strong> Install pre-built Agentforce templates, industry prompt templates, Flow templates, and custom invocable Flow Actions without writing Apex.</li>
-                    </ul>
-                  </div>
-                </div>
-              </details>
-            </div>
-          </div>
-
-          <!-- Objective 6 -->
-          <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between border-b border-gray-100 pb-3 mb-4">
-                <h3 class="text-lg font-bold text-gray-900">6. Data and Analytics Management</h3>
-                <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-sky-100 text-sky-800 whitespace-nowrap">17% (~10–11 Qs)</span>
+              <div class="text-sm font-semibold text-gray-900">Service & Support Apps</div>
+            </button>
+            <button onclick="openObjectiveFromOverview('obj-5')" class="text-left p-3.5 rounded-lg border border-gray-200 hover:border-sky-400 hover:bg-sky-50/40 transition-all">
+              <div class="flex items-center justify-between text-xs font-bold text-sky-700 mb-1">
+                <span>Domain 5</span>
+                <span>10% (~6 Qs)</span>
               </div>
-              <ul class="space-y-2.5 text-xs text-gray-600">
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Data import, export, update, transfer, and mass deletion (Apex Data Loader, Import Wizard).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Data validation tools (duplicate, matching, and validation rules).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Report customization (report types, formulas, buckets, join reports, chart settings).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Sharing model impacts on reports and dashboards (folder permissions, dynamic dashboards).</li>
-              </ul>
-
-              <details class="mt-5 pt-4 border-t border-gray-100 group">
-                <summary class="cursor-pointer text-xs font-semibold text-sky-600 hover:text-sky-700 flex items-center justify-between select-none list-none">
-                  <span>View Study Notes & Exam Tips</span>
-                  <svg class="w-4 h-4 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                  </svg>
-                </summary>
-                <div class="mt-4 space-y-3 text-xs text-gray-700 bg-slate-50 p-4 rounded-lg border border-slate-200/75">
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Data Import Wizard vs. Data Loader & Backups</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Data Import Wizard:</strong> In-browser UI, up to <strong>50,000 records</strong>, supports Accounts, Contacts, Leads, Campaign Members, Solutions, and Custom Objects. Can match duplicates on ID/email and optionally bypass workflows. Cannot export or delete.</li>
-                      <li><strong>Data Loader:</strong> Desktop app/CLI, up to <strong>150 million records</strong>, supports <strong>all objects</strong>, supports export, hard delete, CLI scheduling, and CSV error logs. Does not deduplicate automatically.</li>
-                      <li><strong>Data Export Service & Recycle Bin:</strong> Weekly/monthly scheduled zip exports (downloadable for <strong>48 hours</strong>). Deleted records stay in the Recycle Bin for <strong>15 days</strong>.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Validation, Matching & Duplicate Rules</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Validation Rules:</strong> Formulas evaluate to <code>TRUE</code> when data is invalid, immediately aborting the save before assignment/auto-response rules run (e.g., <code>CloseDate &lt; TODAY()</code>).</li>
-                      <li><strong>Matching vs. Duplicate Rules:</strong> <em>Matching Rules</em> define detection logic (Exact, Fuzzy, or Cross-Object matching). <em>Duplicate Rules</em> define the action when a match is found: <strong>Block</strong>, <strong>Alert &amp; Allow</strong>, or <strong>Report</strong>.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Reports, Custom Report Types & Dashboards</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>4 Report Formats:</strong> <em>Tabular</em> (flat list), <em>Summary</em> (grouped rows + subtotals), <em>Matrix</em> (grouped rows and columns), and <em>Joined</em> (stacks up to 5 report blocks side-by-side).</li>
-                      <li><strong>Custom Report Types & Buckets:</strong> Define object chains ("with" or "with or without" child records). <em>Cross Filters</em> filter a single dataset by child record existence; <em>Bucket Columns</em> categorize values into custom tiers without creating formula fields.</li>
-                      <li><strong>Folder Sharing:</strong> Report/Dashboard visibility is controlled by folder permissions (<em>View</em>, <em>Edit</em>, <em>Manage</em>) shared with Users, Roles, or Public Groups.</li>
-                      <li><strong>Dynamic Dashboards:</strong> Set <em>View Dashboard As = The dashboard viewer</em> so each user sees data according to their own record permissions. Edition limits: <strong>Enterprise (5)</strong>, <strong>Unlimited/Performance (10)</strong>, <strong>Developer (3)</strong>.</li>
-                    </ul>
-                  </div>
-                </div>
-              </details>
-            </div>
-          </div>
-
-          <!-- Objective 7 -->
-          <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between border-b border-gray-100 pb-3 mb-4">
-                <h3 class="text-lg font-bold text-gray-900">7. Automation</h3>
-                <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-sky-100 text-sky-800 whitespace-nowrap">15% (~9 Qs)</span>
+              <div class="text-sm font-semibold text-gray-900">Productivity & Collaboration</div>
+            </button>
+            <button onclick="openObjectiveFromOverview('obj-6')" class="text-left p-3.5 rounded-lg border border-gray-200 hover:border-sky-400 hover:bg-sky-50/40 transition-all">
+              <div class="flex items-center justify-between text-xs font-bold text-sky-700 mb-1">
+                <span>Domain 6</span>
+                <span>17% (~10–11 Qs)</span>
               </div>
-              <ul class="space-y-2.5 text-xs text-gray-600">
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Evaluating automation solutions (escalation rules, assignment rules, default automation user).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Salesforce Flow capabilities (screen flows, record-triggered flows, autolaunched flows, order of execution).</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Approval processes (criteria, approvers, rejections, actions).</li>
-              </ul>
-
-              <details class="mt-5 pt-4 border-t border-gray-100 group">
-                <summary class="cursor-pointer text-xs font-semibold text-sky-600 hover:text-sky-700 flex items-center justify-between select-none list-none">
-                  <span>View Study Notes & Exam Tips</span>
-                  <svg class="w-4 h-4 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                  </svg>
-                </summary>
-                <div class="mt-4 space-y-3 text-xs text-gray-700 bg-slate-50 p-4 rounded-lg border border-slate-200/75">
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Order of Execution & Automation Rules</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Order of Execution Mnemonic — VDAA(R)WEP:</strong> <strong>V</strong>alidation rules &rarr; <strong>D</strong>uplicate rules &rarr; <strong>A</strong>ssignment rules &rarr; <strong>A</strong>uto-<strong>R</strong>esponse rules &rarr; <strong>W</strong>orkflow rules &rarr; <strong>E</strong>scalation rules &rarr; <strong>P</strong>rocesses/Flows.</li>
-                      <li><strong>Default Automation User:</strong> Configured in <em>Setup &rarr; Process Automation Settings</em> to execute automated actions when a specific running user context is missing.</li>
-                      <li><strong>Legacy Tools Exam Tip:</strong> Workflow Rules and Process Builder are retired—always choose <strong>Flow</strong> for general declarative automation scenarios on the exam.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Salesforce Flow Types, Elements & Debugging</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>5 Flow Types:</strong> <em>Screen Flow</em> ("Wizard" for guided user input; deployed on Lightning pages, Utility Bar, Quick Actions, or Experience Cloud), <em>Record-Triggered Flow</em> (runs when a record is created, updated, or deleted), <em>Schedule-Triggered Flow</em> (batch runs at set intervals), <em>Autolaunched Flow</em> (no trigger; invoked by subflows, buttons, or Apex), and <em>Platform Event-Triggered Flow</em>.</li>
-                      <li><strong>Core Elements & Debugging:</strong> <em>Get Records</em>, <em>Create Records</em>, <em>Update Records</em>, and <em>Assignment</em> (sets variable values). Use the <strong>Flow Debugger</strong> to step through variables and troubleshoot failed flows.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Approval Processes</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>When to Use:</strong> Any scenario requiring human review/sign-off (e.g., manager approving a &gt;40% discount) followed by automated actions.</li>
-                      <li><strong>Approvers & Routing:</strong> Submitter chooses manually, auto-assign via standard/custom hierarchy field (e.g., Manager), or assign to specific Users/Queues (<em>First Response</em> vs. <em>Unanimous</em> approval).</li>
-                      <li><strong>4 Action Stages & TEFO Actions:</strong> <em>Initial Submission</em> (often locks record), <em>Approval Steps</em>, <em>Final Approval</em>, <em>Final Rejection</em> (often unlocks record), and <em>Recall Actions</em>. Each stage supports <strong>TEFO</strong>: <strong>T</strong>ask, <strong>E</strong>mail Alert, <strong>F</strong>ield Update, <strong>O</strong>utbound Message.</li>
-                    </ul>
-                  </div>
-                </div>
-              </details>
-            </div>
-          </div>
-
-          <!-- Objective 8 -->
-          <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between border-b border-gray-100 pb-3 mb-4">
-                <h3 class="text-lg font-bold text-gray-900">8. Agentforce</h3>
-                <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-sky-100 text-sky-800 whitespace-nowrap">8% (~5 Qs)</span>
+              <div class="text-sm font-semibold text-gray-900">Data & Analytics Mgmt</div>
+            </button>
+            <button onclick="openObjectiveFromOverview('obj-7')" class="text-left p-3.5 rounded-lg border border-gray-200 hover:border-sky-400 hover:bg-sky-50/40 transition-all">
+              <div class="flex items-center justify-between text-xs font-bold text-sky-700 mb-1">
+                <span>Domain 7</span>
+                <span>15% (~9 Qs)</span>
               </div>
-              <ul class="space-y-2.5 text-xs text-gray-600">
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Agentforce capabilities, use cases, AI security, and agent permissions.</li>
-                <li class="flex items-start"><span class="text-sky-500 mr-2">•</span>Maintaining, updating, and installing prompts & instructions in Agent Builder.</li>
-              </ul>
-
-              <details class="mt-5 pt-4 border-t border-gray-100 group">
-                <summary class="cursor-pointer text-xs font-semibold text-sky-600 hover:text-sky-700 flex items-center justify-between select-none list-none">
-                  <span>View Study Notes & Exam Tips</span>
-                  <svg class="w-4 h-4 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                  </svg>
-                </summary>
-                <div class="mt-4 space-y-3 text-xs text-gray-700 bg-slate-50 p-4 rounded-lg border border-slate-200/75">
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Agent Types & Permission Troubleshooting</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Agentforce SDR (External):</strong> 24/7 inbound lead engagement, answers product questions, qualifies leads, and books meetings for reps.</li>
-                      <li><strong>Agentforce Service Agent (External):</strong> Customer support resolution (verifies identity, updates appointments, processes returns/refunds).</li>
-                      <li><strong>Agentforce Sales Coach (Internal):</strong> Roleplays sales pitches, reviews call recordings, and recommends next best actions on deals.</li>
-                      <li><strong>Agentforce Employee Agent (Internal):</strong> Answers HR/policy questions and automates internal tasks (e.g., reading receipts for expense reimbursement).</li>
-                      <li><strong>Permissions Rule:</strong> Agents strictly inherit the <strong>interacting user's permissions and FLS</strong>. If a user lacks Read/Edit access to a record or field, the agent cannot retrieve or modify it.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Einstein Trust Layer Security</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>PII / Data Masking:</strong> Replaces sensitive data (SSNs, credit cards, emails) with generic placeholders before sending prompts to external LLMs.</li>
-                      <li><strong>Zero Data Retention:</strong> Ensures external LLM providers neither store nor train on customer data.</li>
-                      <li><strong>Prompt Defense & Grounding:</strong> Blocks jailbreaking/prompt injection attempts and enriches prompts with trusted CRM source data.</li>
-                      <li><strong>Toxic Language Detection:</strong> Scans AI <em>outputs</em> to prevent offensive or harmful responses.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 mb-1">Agentforce Builder & Prompt Management</h4>
-                    <ul class="list-disc pl-4 space-y-1">
-                      <li><strong>Agentforce Builder:</strong> Deploys agents to Slack, CRM, or websites. Uses <em>Action Instructions</em> to tell the agent when/how to invoke topic actions and <em>Merge Fields</em> to inject real-time CRM records into prompt templates.</li>
-                      <li><strong>Testing & Monitoring:</strong> Use <strong>Conversation Preview</strong> (with sample questions) for live interactive testing during development, <strong>Enhanced Event Logs</strong> to audit post-interaction events, and add the <strong>Conversation History</strong> component to page layouts so human agents retain full handoff context.</li>
-                    </ul>
-                  </div>
-                </div>
-              </details>
-            </div>
+              <div class="text-sm font-semibold text-gray-900">Automation</div>
+            </button>
+            <button onclick="openObjectiveFromOverview('obj-8')" class="text-left p-3.5 rounded-lg border border-gray-200 hover:border-sky-400 hover:bg-sky-50/40 transition-all">
+              <div class="flex items-center justify-between text-xs font-bold text-sky-700 mb-1">
+                <span>Domain 8</span>
+                <span>8% (~5 Qs)</span>
+              </div>
+              <div class="text-sm font-semibold text-gray-900">Agentforce</div>
+            </button>
           </div>
-
         </div>
+
+        <!-- SECTION 3: Recommended Study Resources -->
+        <div>
+          <h2 class="text-xl font-bold text-gray-900 mb-6 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 bg-sky-600 rounded-full"></span>
+            Recommended Study Resources & Links
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <!-- Resource 1 -->
+            <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-sky-100 text-sky-800">
+                    Official Trailmix
+                  </span>
+                  <span class="text-xs text-gray-500">Salesforce Trailhead</span>
+                </div>
+                <h3 class="text-lg font-bold text-gray-900 mb-1">
+                  Prepare for Your Salesforce Administrator Credential
+                </h3>
+                <p class="text-sm font-semibold text-sky-600 mb-3">
+                  By Trailhead
+                </p>
+                <p class="text-sm text-gray-600 mb-6">
+                  Official guided learning path containing modules, projects, and superbadges designed specifically to prepare for the Admin exam.
+                </p>
+              </div>
+              <a href="https://trailhead.salesforce.com/users/strailhead/trailmixes/prepare-for-your-salesforce-administrator-credential" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full px-4 py-2 border border-transparent text-sm font-medium rounded-lg text-white bg-sky-600 hover:bg-sky-700 transition-colors">
+                Open Trailmix
+                <svg class="ml-2 w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M11 3a1 1 0 100 2h2.586l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z" />
+                  <path d="M5 5a2 2 0 00-2 2v8a2 2 0 002 2h8a2 2 0 002-2v-3a1 1 0 10-2 0v3H5V7h3a1 1 0 000-2H5z" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Resource 2 -->
+            <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-sky-100 text-sky-800">
+                    Official Trail
+                  </span>
+                  <span class="text-xs text-gray-500">Salesforce Trailhead</span>
+                </div>
+                <h3 class="text-lg font-bold text-gray-900 mb-1">
+                  Study for the Administrator Certification Exam
+                </h3>
+                <p class="text-sm font-semibold text-sky-600 mb-3">
+                  By Trailhead
+                </p>
+                <p class="text-sm text-gray-600 mb-6">
+                  Structured exam-prep trail covering every domain objective, flashcards, and practice scenarios directly from Salesforce.
+                </p>
+              </div>
+              <a href="https://trailhead.salesforce.com/en/content/learn/trails/administrator-certification-prep" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full px-4 py-2 border border-transparent text-sm font-medium rounded-lg text-white bg-sky-600 hover:bg-sky-700 transition-colors">
+                Open Certification Trail
+                <svg class="ml-2 w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M11 3a1 1 0 100 2h2.586l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z" />
+                  <path d="M5 5a2 2 0 00-2 2v8a2 2 0 002 2h8a2 2 0 002-2v-3a1 1 0 10-2 0v3H5V7h3a1 1 0 000-2H5z" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Resource 3 -->
+            <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-sky-100 text-sky-800">
+                    Interactive Checklist
+                  </span>
+                  <span class="text-xs text-gray-500">Cert++</span>
+                </div>
+                <h3 class="text-lg font-bold text-gray-900 mb-1">
+                  Platform Administrator Study Checklist
+                </h3>
+                <p class="text-sm font-semibold text-sky-600 mb-3">
+                  By Cert++
+                </p>
+                <p class="text-sm text-gray-600 mb-6">
+                  Comprehensive study checklist mapping out every concept, domain objective, and topic required to pass the exam.
+                </p>
+              </div>
+              <a href="https://www.certplusplus.com/resources/platform-administrator/study-checklist" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full px-4 py-2 border border-transparent text-sm font-medium rounded-lg text-white bg-sky-600 hover:bg-sky-700 transition-colors">
+                Open Study Checklist
+                <svg class="ml-2 w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M11 3a1 1 0 100 2h2.586l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z" />
+                  <path d="M5 5a2 2 0 00-2 2v8a2 2 0 002 2h8a2 2 0 002-2v-3a1 1 0 10-2 0v3H5V7h3a1 1 0 000-2H5z" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Resource 4 -->
+            <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-sky-100 text-sky-800">
+                    Practice Arcade
+                  </span>
+                  <span class="text-xs text-gray-500">Interactive App</span>
+                </div>
+                <h3 class="text-lg font-bold text-gray-900 mb-1">
+                  Salesforce Admin Study Arcade
+                </h3>
+                <p class="text-sm font-semibold text-sky-600 mb-3">
+                  By Admin Study Arcade
+                </p>
+                <p class="text-sm text-gray-600 mb-6">
+                  Gamified review application for practicing Salesforce Admin scenarios, concepts, and key exam questions.
+                </p>
+              </div>
+              <a href="https://admin-study-arcade.netlify.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full px-4 py-2 border border-transparent text-sm font-medium rounded-lg text-white bg-sky-600 hover:bg-sky-700 transition-colors">
+                Open Study Arcade
+                <svg class="ml-2 w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M11 3a1 1 0 100 2h2.586l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z" />
+                  <path d="M5 5a2 2 0 00-2 2v8a2 2 0 002 2h8a2 2 0 002-2v-3a1 1 0 10-2 0v3H5V7h3a1 1 0 000-2H5z" />
+                </svg>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
       </div>
 
-      <!-- SECTION 3: Recommended Study Resources -->
-      <div>
-        <h2 class="text-xl font-bold text-gray-900 mb-6 flex items-center gap-2">
-          <span class="w-2.5 h-2.5 bg-sky-600 rounded-full"></span>
-          Recommended Study Resources & Links
-        </h2>
+      <!-- ========================================================= -->
+      <!-- TAB 2: EXAM OBJECTIVES & DEEP-DIVE STUDY NOTES            -->
+      <!-- ========================================================= -->
+      <div id="panel-objectives" class="hidden space-y-8">
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Domain Selector Bar -->
+        <div class="bg-white rounded-xl border border-gray-200 p-4 shadow-sm">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-gray-500">Select an Exam Domain</span>
+            <span class="text-xs text-gray-500">Full-size study guides, visual diagrams &amp; Trailhead modules</span>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+            <button onclick="selectDomain('obj-1')" id="dom-btn-obj-1" class="domain-btn text-left p-3 rounded-lg border-2 border-sky-600 bg-sky-50 text-sky-900 transition-all">
+              <div class="text-xs font-bold text-sky-600">15% • ~9 Qs</div>
+              <div class="text-sm font-bold leading-snug mt-0.5">1. Configuration &amp; Setup</div>
+            </button>
+            <button onclick="selectDomain('obj-2')" id="dom-btn-obj-2" class="domain-btn text-left p-3 rounded-lg border border-gray-200 bg-white hover:border-sky-300 text-gray-700 transition-all">
+              <div class="text-xs font-semibold text-gray-500">15% • ~9 Qs</div>
+              <div class="text-sm font-bold leading-snug mt-0.5">2. Object Mgr &amp; App Builder</div>
+            </button>
+            <button onclick="selectDomain('obj-3')" id="dom-btn-obj-3" class="domain-btn text-left p-3 rounded-lg border border-gray-200 bg-white hover:border-sky-300 text-gray-700 transition-all">
+              <div class="text-xs font-semibold text-gray-500">10% • ~6 Qs</div>
+              <div class="text-sm font-bold leading-snug mt-0.5">3. Sales &amp; Marketing</div>
+            </button>
+            <button onclick="selectDomain('obj-4')" id="dom-btn-obj-4" class="domain-btn text-left p-3 rounded-lg border border-gray-200 bg-white hover:border-sky-300 text-gray-700 transition-all">
+              <div class="text-xs font-semibold text-gray-500">10% • ~6 Qs</div>
+              <div class="text-sm font-bold leading-snug mt-0.5">4. Service &amp; Support</div>
+            </button>
+            <button onclick="selectDomain('obj-5')" id="dom-btn-obj-5" class="domain-btn text-left p-3 rounded-lg border border-gray-200 bg-white hover:border-sky-300 text-gray-700 transition-all">
+              <div class="text-xs font-semibold text-gray-500">10% • ~6 Qs</div>
+              <div class="text-sm font-bold leading-snug mt-0.5">5. Productivity &amp; Collab</div>
+            </button>
+            <button onclick="selectDomain('obj-6')" id="dom-btn-obj-6" class="domain-btn text-left p-3 rounded-lg border border-gray-200 bg-white hover:border-sky-300 text-gray-700 transition-all">
+              <div class="text-xs font-semibold text-gray-500">17% • ~10–11 Qs</div>
+              <div class="text-sm font-bold leading-snug mt-0.5">6. Data &amp; Analytics</div>
+            </button>
+            <button onclick="selectDomain('obj-7')" id="dom-btn-obj-7" class="domain-btn text-left p-3 rounded-lg border border-gray-200 bg-white hover:border-sky-300 text-gray-700 transition-all">
+              <div class="text-xs font-semibold text-gray-500">15% • ~9 Qs</div>
+              <div class="text-sm font-bold leading-snug mt-0.5">7. Automation</div>
+            </button>
+            <button onclick="selectDomain('obj-8')" id="dom-btn-obj-8" class="domain-btn text-left p-3 rounded-lg border border-gray-200 bg-white hover:border-sky-300 text-gray-700 transition-all">
+              <div class="text-xs font-semibold text-gray-500">8% • ~5 Qs</div>
+              <div class="text-sm font-bold leading-snug mt-0.5">8. Agentforce</div>
+            </button>
+          </div>
+        </div>
 
-          <!-- Resource 1 -->
-          <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
-            <div>
-              <div class="flex items-center justify-between mb-3">
-                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-sky-100 text-sky-800">
-                  Official Trailmix
-                </span>
-                <span class="text-xs text-gray-500">Salesforce Trailhead</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 mb-1">
-                Prepare for Your Salesforce Administrator Credential
-              </h3>
-              <p class="text-sm font-semibold text-sky-600 mb-3">
-                By Trailhead
-              </p>
-              <p class="text-sm text-gray-600 mb-6">
-                Official guided learning path containing modules, projects, and superbadges designed specifically to prepare for the Admin exam.
-              </p>
+        <!-- ======================================================= -->
+        <!-- DOMAIN 1: CONFIGURATION AND SETUP                       -->
+        <!-- ======================================================= -->
+        <article id="content-obj-1" class="domain-panel bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden">
+          <div class="bg-gradient-to-r from-sky-700 to-blue-700 px-6 sm:px-8 py-6 text-white">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-white/20 uppercase tracking-wider">Domain 1 of 8</span>
+              <span class="px-3 py-1 rounded-full text-sm font-bold bg-white text-sky-800">Weighting: 15% (~9 Questions)</span>
             </div>
-            <a href="https://trailhead.salesforce.com/users/strailhead/trailmixes/prepare-for-your-salesforce-administrator-credential" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full px-4 py-2 border border-transparent text-sm font-medium rounded-lg text-white bg-sky-600 hover:bg-sky-700 transition-colors">
-              Open Trailmix
-              <svg class="ml-2 w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                <path d="M11 3a1 1 0 100 2h2.586l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z" />
-                <path d="M5 5a2 2 0 00-2 2v8a2 2 0 002 2h8a2 2 0 002-2v-3a1 1 0 10-2 0v3H5V7h3a1 1 0 000-2H5z" />
-              </svg>
-            </a>
+            <h2 class="text-2xl sm:text-3xl font-extrabold mt-3">1. Configuration and Setup</h2>
+            <p class="text-sky-100 text-sm sm:text-base mt-1">Company settings, declarative UI customization, user administration, security controls, and the Salesforce record-sharing model.</p>
           </div>
 
-          <!-- Resource 2 -->
-          <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
-            <div>
-              <div class="flex items-center justify-between mb-3">
-                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-sky-100 text-sky-800">
-                  Interactive Checklist
-                </span>
-                <span class="text-xs text-gray-500">Cert++</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 mb-1">
-                Platform Administrator Study Checklist
-              </h3>
-              <p class="text-sm font-semibold text-sky-600 mb-3">
-                By Cert++
-              </p>
-              <p class="text-sm text-gray-600 mb-6">
-                Comprehensive study checklist mapping out every concept, domain objective, and topic required to pass the exam.
-              </p>
-            </div>
-            <a href="https://www.certplusplus.com/resources/platform-administrator/study-checklist" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full px-4 py-2 border border-transparent text-sm font-medium rounded-lg text-white bg-sky-600 hover:bg-sky-700 transition-colors">
-              Open Study Checklist
-              <svg class="ml-2 w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                <path d="M11 3a1 1 0 100 2h2.586l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z" />
-                <path d="M5 5a2 2 0 00-2 2v8a2 2 0 002 2h8a2 2 0 002-2v-3a1 1 0 10-2 0v3H5V7h3a1 1 0 000-2H5z" />
-              </svg>
-            </a>
-          </div>
+          <div class="p-6 sm:p-8 space-y-8 text-base leading-relaxed text-gray-700">
 
-          <!-- Resource 3 -->
-          <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
-            <div>
-              <div class="flex items-center justify-between mb-3">
-                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-sky-100 text-sky-800">
-                  Practice Arcade
-                </span>
-                <span class="text-xs text-gray-500">Interactive App</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 mb-1">
-                Salesforce Admin Study Arcade
-              </h3>
-              <p class="text-sm font-semibold text-sky-600 mb-3">
-                By Admin Study Arcade
-              </p>
-              <p class="text-sm text-gray-600 mb-6">
-                Gamified review application for practicing Salesforce Admin scenarios, concepts, and key exam questions.
-              </p>
+            <!-- Official Exam Sub-Objectives -->
+            <div class="bg-sky-50/70 border border-sky-200 rounded-xl p-5">
+              <h3 class="text-base font-bold text-sky-950 mb-3">Official Exam Sub-Objectives</h3>
+              <ul class="space-y-2 text-sm text-sky-900 list-disc pl-5">
+                <li>Describe the information found in company settings (fiscal year, business hours, currency management, default settings).</li>
+                <li>Distinguish and understand declarative configuration of the UI (UI/UX settings, app menu, list views, global actions, Lightning App Builder).</li>
+                <li>Demonstrate proper setup and maintenance of users (unique usernames, locales, working hours, license distribution, freezing vs. deactivating).</li>
+                <li>Explain organization security controls (Identity Verification, Setup Audit Trail, Login Hours, Session Settings, Login Access).</li>
+                <li>Apply appropriate security controls using the Salesforce sharing model (OWDs, Role Hierarchy, Sharing Rules, Public Groups, Teams).</li>
+                <li>Determine appropriate use of Custom Profiles, Permission Sets, Permission Set Groups, and Muting Permission Sets.</li>
+              </ul>
             </div>
-            <a href="https://admin-study-arcade.netlify.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full px-4 py-2 border border-transparent text
+
+            <!-- Visual Diagram: Record Access Funnel & Freezing vs Deactivating -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              <!-- Visual 1: Salesforce Record-Level Security Funnel SVG -->
+              <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 flex flex-col justify-between">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-sky-700">Visual Architecture</span>
+                  <h4 class="text-lg font-bold text-gray-900 mt-0.5 mb-3">Record-Level Visibility Funnel</h4>
+                </div>
+                <svg viewBox="0 0 420 250" class="w-full h-auto my-2" role="img" aria-label="Salesforce Record-Level Security Funnel showing OWDs, Role Hierarchy, Sharing Rules, and Manual Sharing">
+                  <!-- Funnel Layers (Bottom-Up Opening) -->
+                  <polygon points="30,20 390,20 355,68 65,68" fill="#0284c7" rx="6" />
+                  <text x="210" y="42" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">4. Manual Sharing &amp; Account/Case Teams</text>
+                  <text x="210" y="58" text-anchor="middle" fill="#e0f2fe" font-size="10">One-off record grants &amp; account collaboration</text>
+
+                  <polygon points="68,74 352,74 318,122 102,122" fill="#0369a1" />
+                  <text x="210" y="96" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">3. Sharing Rules (Lateral Access)</text>
+                  <text x="210" y="112" text-anchor="middle" fill="#e0f2fe" font-size="10">Owner-based or Criteria-based across branches</text>
+
+                  <polygon points="105,128 315,128 280,176 140,176" fill="#15803d" />
+                  <text x="210" y="150" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">2. Role Hierarchy (Vertical Access)</text>
+                  <text x="210" y="166" text-anchor="middle" fill="#dcfce7" font-size="10">Managers automatically see subordinates' records</text>
+
+                  <polygon points="143,182 277,182 245,232 175,232" fill="#d97706" />
+                  <text x="210" y="205" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">1. OWDs (Baseline)</text>
+                  <text x="210" y="220" text-anchor="middle" fill="#fef3c7" font-size="10">Most restrictive starting point</text>
+
+                  <!-- Upward Arrow -->
+                  <line x1="22" y1="225" x2="22" y2="32" stroke="#0284c7" stroke-width="3" />
+                  <polygon points="22,22 16,35 28,35" fill="#0284c7" />
+                  <text x="14" y="130" text-anchor="middle" fill="#0369a1" font-size="10" font-weight="bold" transform="rotate(-90 14,130)">VISIBILITY OPENS UP</text>
+                </svg>
+                <p class="text-xs text-gray-600 mt-2"><strong>Rule of Thumb:</strong> You can never use sharing rules or role hierarchies to restrict access below the Organization-Wide Default (OWD) baseline—only to open it up.</p>
+              </div>
+
+              <!-- Visual 2: Freezing vs. Deactivating Comparison Table -->
+              <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 flex flex-col justify-between">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-sky-700">High-Yield Exam Comparison</span>
+                  <h4 class="text-lg font-bold text-gray-900 mt-0.5 mb-3">Freezing vs. Deactivating a User</h4>
+                  <div class="overflow-x-auto bg-white rounded-lg border border-gray-200">
+                    <table class="w-full text-left text-xs sm:text-sm">
+                      <thead class="bg-gray-100 text-gray-700 font-bold border-b border-gray-200">
+                        <tr>
+                          <th class="py-2.5 px-3">Feature</th>
+                          <th class="py-2.5 px-3 text-sky-700">Freeze User</th>
+                          <th class="py-2.5 px-3 text-rose-700">Deactivate User</th>
+                        </tr>
+                      </thead>
+                      <tbody class="divide-y divide-gray-200">
+                        <tr>
+                          <td class="py-2.5 px-3 font-semibold">Login Access</td>
+                          <td class="py-2.5 px-3">Blocked immediately</td>
+                          <td class="py-2.5 px-3">Blocked immediately</td>
+                        </tr>
+                        <tr>
+                          <td class="py-2.5 px-3 font-semibold">User License</td>
+                          <td class="py-2.5 px-3">Still consumed</td>
+                          <td class="py-2.5 px-3 text-emerald-700 font-semibold">Freed for reuse</td>
+                        </tr>
+                        <tr>
+                          <td class="py-2.5 px-3 font-semibold">Automations</td>
+                          <td class="py-2.5 px-3">Unaffected (zero side effects)</td>
+                          <td class="py-2.5 px-3">Can break rules/alerts</td>
+                        </tr>
+                        <tr>
+                          <td class="py-2.5 px-3 font-semibold">Best Use Case</td>
+                          <td class="py-2.5 px-3">Urgent lockouts or while reassigning default owners</td>
+                          <td class="py-2.5 px-3">Permanent employee offboarding</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+                <p class="text-xs text-gray-600 mt-3"><strong>Exam Trap:</strong> Users can <em>never</em> be deleted. You cannot deactivate a user who is a Dashboard Running User or recipient of a workflow email alert until reassigned.</p>
+              </div>
+            </div>
+
+            <!-- Detailed Notes Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="space-y-3">
+                <h3 class="text-lg font-bold text-gray-900 border-b border-gray-200 pb-2">Company Settings &amp; Fiscal Year</h3>
+                <ul class="space-y-2.5 text-sm sm:text-base list-disc pl-5">
+                  <li><strong>Company Information:</strong> Displays org name, Salesforce/feature licenses, data &amp; file storage limits, Default Language, Default Locale (controls name, date/time, phone, address, and number formats—e.g., <code>21/10/1959</code> in UK vs. <code>14.11.1975</code> in Germany), and Default Time Zone. Users can override locale, language, and time zone in their personal settings.</li>
+                  <li><strong>Standard vs. Custom Fiscal Year:</strong> <em>Standard</em> follows the Gregorian calendar (starts on the 1st of any month). <em>Custom</em> allows non-1st start dates and 13-week quarters (4-4-5); once enabled, it <strong>cannot be deactivated</strong>.</li>
+                  <li><strong>Currency Management:</strong> Enabling Multiple Currencies cannot be undone. Set the Corporate Currency, activate currencies, and enter conversion rates. <em>Advanced Currency Management (ACM)</em> tracks dated exchange rates for opportunities over time.</li>
+                  <li><strong>Business Hours &amp; Holidays:</strong> Define support team operating hours across multiple time zones and regions for case escalation and SLA milestones.</li>
+                </ul>
+              </div>
+
+              <div class="space-y-3">
+                <h3 class="text-lg font-bold text-gray-900 border-b border-gray-200 pb-2">Declarative UI &amp; App Customization</h3>
+                <ul class="space-y-2.5 text-sm sm:text-base list-disc pl-5">
+                  <li><strong>Lightning App Builder:</strong> Builds <em>App Pages</em>, <em>Home Pages</em>, and <em>Record Pages</em>. Use <strong>Conditional Component Visibility</strong> to show/hide components based on Record Field values, Device (Desktop vs. Phone), or User permissions/roles.</li>
+                  <li><strong>App Menu vs. App Manager:</strong> <em>App Menu</em> sets the default order and visibility of apps in the App Launcher for new users. <em>App Manager</em> configures individual Lightning apps, assigns them to profiles, and sets custom app logos and navigation header colors.</li>
+                  <li><strong>List Views, Inline Editing &amp; Kanban:</strong> Inline editing requires both <em>Enable Inline Editing</em> and <em>Enable Enhanced Lists</em> turned on in User Interface settings. <em>Kanban</em> lets reps drag and drop records across picklist columns. <em>List Email</em> sends mass individualized emails using merge fields.</li>
+                </ul>
+              </div>
+
+              <div class="space-y-3">
+                <h3 class="text-lg font-bold text-gray-900 border-b border-gray-200 pb-2">Security Controls &amp; Auditing</h3>
+                <ul class="space-y-2.5 text-sm sm:text-base list-disc pl-5">
+                  <li><strong>Login Hours &amp; IP Ranges:</strong> Configured on <em>Profiles</em>. Login Hours restrict when users can log in (evaluated in the org's default time zone). Trusted IP Ranges (org-wide) bypass device activation; Profile Login IP Ranges strictly block logins outside allowed IPs.</li>
+                  <li><strong>Session Settings &amp; MFA:</strong> Session timeout defaults to <strong>2 hours</strong> (configurable from 15 minutes to 24 hours). New User Welcome Email links expire in 1, 7 (default), or 180 days. MFA enforces two verification factors (password + authenticator).</li>
+                  <li><strong>Setup Audit Trail:</strong> Tracks the last 20 setup changes in the UI and offers a 6-month CSV download—always check here first when a setting or automation suddenly stops working.</li>
+                  <li><strong>Login Access:</strong> Enable <em>Administrators Can Log in as Any User</em> under Login Access Policies to replicate and troubleshoot user-specific record errors.</li>
+                </ul>
+              </div>
+
+              <div class="space-y-3">
+                <h3 class="text-lg font-bold text-gray-900 border-b border-gray-200 pb-2">Profiles, Permission Sets &amp; Muting (POP)</h3>
+                <ul class="space-y-2.5 text-sm sm:text-base list-disc pl-5">
+                  <li><strong>Golden Rule of Access:</strong> <em>Profiles</em> establish the baseline minimum access (every user has exactly <strong>one Profile</strong>), while <em>Permission Sets</em> grant additive permissions without changing profiles.</li>
+                  <li><strong>Object &amp; Field Access:</strong> Profiles and Permission Sets control object-level <strong>CRED</strong> (Create, Read, Edit, Delete) and <strong>Field-Level Security (FLS)</strong> (Visible / Read-Only).</li>
+                  <li><strong>Permission Set Groups &amp; Muting:</strong> Bundle multiple permission sets into one reusable assignment for a job role. Use a <strong>Muting Permission Set</strong> inside a group to revoke a specific permission (e.g., <em>Export Reports</em> or <em>Delete Cases</em>) for a subset of users.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Suggested Trailheads -->
+            <div class="bg-slate-900 text-white rounded-xl p-6">
+              <div class="flex items-center gap-2 text-sky-400 text-xs font-bold uppercase tracking-wider mb-2">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/></svg>
+                Recommended Trailhead Modules
+              </div>
+              <h4 class="text-lg font-bold mb-4">Hands-On Practice for Configuration &amp; Setup</h4>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <a href="https://trailhead.salesforce.com/content/learn/modules/company_wide_org_settings" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-lg bg-white/10 hover:bg-white/20 transition-colors">
+                  <div class="text-xs text-sky-300 font-semibold">Module</div>
+                  <div class="text-sm font-bold mt-0.5">Company-Wide Org Settings &rarr;</div>
+                </a>
+                <a href="https://trailhead.salesforce.com/content/learn/modules/data_security" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-lg bg-white/10 hover:bg-white/20 transition-colors">
+                  <div class="text-xs text
